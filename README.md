@@ -306,3 +306,24 @@ QAClip caches text vectors and releases the text encoder before vision inference
 The dedicated workflow `.github/workflows/docker-build-rv182x.yml` builds an 11-model matrix on push and supports selecting one model with workflow_dispatch.
 
 RK182x models now share a firmware / driver / proxy bootstrap base; see [runtime guide](runtime/rv182x-rk3588/README.md). Firmware recovery requires explicit authorization.
+
+<!-- rk3572-cv:start -->
+## RK3572 · RKNN3
+
+Integrated NPU · INT8 W8A8 · RKNN3 Lite 1.1.0. Set up the [native runtime](runtime/rk3572/README.md) and follow each project's board instructions. [Check ARM64 image builds](https://github.com/Seeed-Projects/reComputer-RK-CV/actions/workflows/docker-build-rk3572.yml).
+
+| Project | Variants |
+|---|---|
+| [MobileNetV2](src/rk3572_mobilenetv2/README.md) | `mobilenetv2-12` |
+| [QA-CLIP ViT-L/14](src/rk3572_qaclip/README.md) | `qaclip-vit-l14` |
+| [RAFT-Stereo](src/rk3572_raft_stereo/README.md) | `raftstereo-eth3d-160x240`, `raftstereo-middlebury-160x240`, `raftstereo-sceneflow-160x240`, `raftstereo-realtime-160x240` |
+| [ResNet50-v2](src/rk3572_resnet/README.md) | `resnet50-v2-7` |
+| [YOLO26](src/rk3572_yolo26/README.md) | `yolo26n`, `yolo26s`, `yolo26m` |
+| [YOLO26 Pose](src/rk3572_yolo26_pose/README.md) | `yolo26n-pose`, `yolo26s-pose`, `yolo26m-pose` |
+| [YOLO26 Segment](src/rk3572_yolo26_segment/README.md) | `yolo26n-seg`, `yolo26s-seg`, `yolo26m-seg` |
+| [YOLOv5](src/rk3572_yolov5/README.md) | `yolov5n`, `yolov5s`, `yolov5m` |
+| [YOLOv6](src/rk3572_yolov6/README.md) | `yolov6n`, `yolov6s`, `yolov6m` |
+| [YOLOv8](src/rk3572_yolov8/README.md) | `yolov8n`, `yolov8s`, `yolov8m` |
+
+[Board validation and retest instructions (Chinese)](docs/rk3572/ACCEPTANCE_zh.md)
+<!-- rk3572-cv:end -->

@@ -1,0 +1,10 @@
+services:
+  app:
+    image: rk3572-mobilenetv2:local
+    build:
+      context: .
+      dockerfile: ../../docker/rk3572/mobilenetv2.dockerfile
+    privileged: true
+    network_mode: host
+    environment:
+      MODEL_VARIANT: ${MODEL_VARIANT:-mobilenetv2-12}

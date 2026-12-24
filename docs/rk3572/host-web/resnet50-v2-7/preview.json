@@ -1,0 +1,42 @@
+{
+  "execution": "macOS ONNX Runtime CPU HTTP regression",
+  "hardware_inference": false,
+  "rknn_inference": false,
+  "browser_automation": false,
+  "family": "resnet",
+  "variant": "resnet50-v2-7",
+  "mode": "preview",
+  "status": "passed",
+  "arguments": [
+    "--variant",
+    "resnet50-v2-7",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "0",
+    "--video",
+    "video/test.mp4"
+  ],
+  "inputs": {
+    "resnet50-v2-7": {
+      "onnx_sha256": "868b9232278efd4da8f10b9a99070eeaa983cd32ffbb2883b111219114242bb1",
+      "outputs": [
+        "resnetv24_dense0_fwd"
+      ],
+      "ort": "1.22.1"
+    }
+  },
+  "service_sha256": "b6151c623c6b1f3c1136a4cae5a13948e077cc33bdf6f0f87ee84ef274092612",
+  "engine_sha256": "0fe7bdec3ac38eb3598ba8f67fa99e5fcf912d827004e98194772a38a6862971",
+  "ui_sha256": "890e900cab3ae98264a6e879cc0c196a581fbebdfd66596973f46209ad43f6d1",
+  "index_html": true,
+  "health_ok": true,
+  "snapshot_hw": [
+    720,
+    1280
+  ],
+  "mjpeg": true,
+  "concurrent_identical_predictions": 8,
+  "current_frame_prediction": true,
+  "current_frame_predictions": 5
+}

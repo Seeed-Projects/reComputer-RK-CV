@@ -1,0 +1,42 @@
+{
+  "execution": "macOS ONNX Runtime CPU HTTP regression",
+  "hardware_inference": false,
+  "rknn_inference": false,
+  "browser_automation": false,
+  "family": "mobilenetv2",
+  "variant": "mobilenetv2-12",
+  "mode": "preview",
+  "status": "passed",
+  "arguments": [
+    "--variant",
+    "mobilenetv2-12",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "0",
+    "--video",
+    "video/test.mp4"
+  ],
+  "inputs": {
+    "mobilenetv2-12": {
+      "onnx_sha256": "10c7eccc10d48a50265ed7904e00673690d56d1653a8e1e90a4b2b69e5add47a",
+      "outputs": [
+        "output"
+      ],
+      "ort": "1.22.1"
+    }
+  },
+  "service_sha256": "85f31f73a2b5d637527b177e184e945ff46bc67f49e63429058d5e0ad8f60b63",
+  "engine_sha256": "0fe7bdec3ac38eb3598ba8f67fa99e5fcf912d827004e98194772a38a6862971",
+  "ui_sha256": "1be790131d158eb1fdf878f8b454a1058bab0a4f2d201914be74a71a90dac89f",
+  "index_html": true,
+  "health_ok": true,
+  "snapshot_hw": [
+    720,
+    1280
+  ],
+  "mjpeg": true,
+  "concurrent_identical_predictions": 8,
+  "current_frame_prediction": true,
+  "current_frame_predictions": 5
+}

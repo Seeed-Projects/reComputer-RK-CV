@@ -1,0 +1,25 @@
+{
+  "health": {
+    "status": "ok",
+    "model": "raftstereo-sceneflow-160x240",
+    "quantization": "w8a8",
+    "runtime": "RKNN3 Lite 1.1.0",
+    "accelerator": "rk3572",
+    "host": "rk3572",
+    "inference_count": 1,
+    "iterations": 1
+  },
+  "paired_upload": true,
+  "sample_jpeg": true,
+  "missing_input_status": 422,
+  "final_health": {
+    "status": "ok",
+    "model": "raftstereo-sceneflow-160x240",
+    "quantization": "w8a8",
+    "runtime": "RKNN3 Lite 1.1.0",
+    "accelerator": "rk3572",
+    "host": "rk3572",
+    "inference_count": 3,
+    "iterations": 1
+  }
+}

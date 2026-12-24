@@ -1,0 +1,10 @@
+services:
+  app:
+    image: rk3572-qaclip:local
+    build:
+      context: .
+      dockerfile: ../../docker/rk3572/qaclip.dockerfile
+    privileged: true
+    network_mode: host
+    environment:
+      MODEL_VARIANT: ${MODEL_VARIANT:-qaclip-vit-l14}

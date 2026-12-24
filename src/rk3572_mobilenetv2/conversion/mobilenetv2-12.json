@@ -1,0 +1,41 @@
+{
+  "config": {
+    "target_platform": "rk3572",
+    "core_num": 1,
+    "quantized_dtype": "w8a8",
+    "quantized_algorithm": "normal",
+    "quantized_method": "channel",
+    "input_attrs": {
+      "input": {
+        "dtype": "uint8",
+        "layout": "NHWC"
+      }
+    },
+    "mean_values": [
+      [
+        123.675,
+        116.28,
+        103.53
+      ]
+    ],
+    "std_values": [
+      [
+        58.395,
+        57.120000000000005,
+        57.375
+      ]
+    ]
+  },
+  "do_quantization": true,
+  "outputs": null,
+  "onnx_sha256": "10c7eccc10d48a50265ed7904e00673690d56d1653a8e1e90a4b2b69e5add47a",
+  "calibration_list_sha256": "36ed392c91c5f369b117523d8d59a8440111d4c638a2cc26201c5b4eb9101127",
+  "name": "mobilenetv2-12",
+  "toolkit": "1.1.0",
+  "seconds": 7.783,
+  "hashes": [
+    "018ff703d12ee05fffc45d4c78fa4f40c78499f4d391450c6c9f56424230964a",
+    "196535733ed9088ac5a3a32fe45c1965063512c885d0ae765e2210e8fe1f6e84"
+  ],
+  "calibration_samples": 20
+}

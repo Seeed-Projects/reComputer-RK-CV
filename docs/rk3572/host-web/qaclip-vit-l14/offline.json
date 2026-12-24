@@ -1,0 +1,63 @@
+{
+  "execution": "ONNX Runtime CPU HTTP regression",
+  "hardware_inference": false,
+  "rknn_inference": false,
+  "browser_automation": false,
+  "family": "qaclip",
+  "variant": "qaclip-vit-l14",
+  "mode": "offline",
+  "status": "passed",
+  "arguments": [
+    "--variant",
+    "qaclip-vit-l14",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "0",
+    "--camera_id",
+    "-1"
+  ],
+  "inputs": {
+    "qaclip-text": {
+      "onnx_sha256": "13c75fe0f32cbf8af3580048ed29cdd74fb1224c878ed1fcc33a853b7fc94cd4",
+      "outputs": [
+        "text_features"
+      ],
+      "ort": "1.22.1"
+    },
+    "qaclip-vision": {
+      "onnx_sha256": "a93fe02b4edea824a06c92d12a83b07d14ec4dc2d31b949c07e779a99ed61ea0",
+      "outputs": [
+        "image_features"
+      ],
+      "ort": "1.22.1"
+    }
+  },
+  "service_sha256": "b4f974f3356e803897d3b21abfcd23622ac6be49c1428c730632a409c0f749c1",
+  "engine_sha256": "0fe7bdec3ac38eb3598ba8f67fa99e5fcf912d827004e98194772a38a6862971",
+  "ui_sha256": "91f89c3c41ef33b9163033c9de54329b2d530d9b631e94ec5350c0f78bf1b0d5",
+  "index_html": true,
+  "health_ok": true,
+  "preview_enabled": false,
+  "disabled_feed_status": 409,
+  "disabled_snapshot_status": 503,
+  "missing_frame_status": 503,
+  "invalid_threshold_status": 422,
+  "invalid_image_status": 400,
+  "prompt_update": true,
+  "video_source": "video/test.mp4",
+  "video_frame_prediction": true,
+  "upload": true,
+  "listed": true,
+  "progress": 100,
+  "download": true,
+  "uploaded_frames": 5,
+  "decoded_frames": 5,
+  "output_hw": [
+    360,
+    640
+  ],
+  "downloaded_sha256": "117438a13391fa252e9d0b739efe0e5d267ad50a1b64cb4af9040d42c107cc52",
+  "special_engine_sha256": "89d09b4c6aed1a88886a8c186fffa85e6a71973635f7cee963348bd3ffdb0fb0",
+  "source_video_sha256": "4b4f60ba4dcafcba893d8d5980941462bac8562cdb60a3075ad9c45fe9a2bb68"
+}

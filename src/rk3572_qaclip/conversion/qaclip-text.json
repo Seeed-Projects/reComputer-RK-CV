@@ -1,0 +1,31 @@
+{
+  "stage": "qaclip-text",
+  "config": {
+    "target_platform": "rk3572",
+    "core_num": 1,
+    "quantized_dtype": "w8a8",
+    "quantized_algorithm": "normal",
+    "quantized_method": "channel",
+    "input_attrs": {
+      "input_embeds": {
+        "dtype": "float32"
+      },
+      "attention_mask": {
+        "dtype": "float32"
+      },
+      "position_ids": {
+        "dtype": "int32"
+      }
+    }
+  },
+  "do_quantization": true,
+  "onnx_sha256": "13c75fe0f32cbf8af3580048ed29cdd74fb1224c878ed1fcc33a853b7fc94cd4",
+  "name": "qaclip-text",
+  "toolkit": "1.1.0",
+  "seconds": 20.56,
+  "hashes": [
+    "c6d0dd4fb08583e6a5d9d4351a3b3d02ab0bde55aa56d79e9447d8110ba49922",
+    "fd52195e0edb2ed06a161601d1bd25165b94639cb292ec8a1efab5d02cd724ec"
+  ],
+  "calibration_samples": 8
+}

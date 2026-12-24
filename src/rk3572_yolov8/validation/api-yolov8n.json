@@ -1,0 +1,160 @@
+{
+  "health": {
+    "status": "ok",
+    "model": "yolov8n",
+    "quantization": "w8a8",
+    "accelerator": "rk3572",
+    "host": "rk3572",
+    "runtime": "rknn3-toolkit-lite 1.1.0",
+    "inference_count": 7,
+    "runtime_ms": 33.26,
+    "total_ms": 72.03,
+    "preview_enabled": true,
+    "preview_frames": 7,
+    "preview_error": ""
+  },
+  "snapshot": true,
+  "concurrent_identical_predictions": 8,
+  "invalid_threshold_status": 422,
+  "invalid_media_status": 400,
+  "mjpeg": true,
+  "predictions": [
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.6326107978820801,
+      "box": {
+        "x1": 904,
+        "y1": 629,
+        "x2": 1062,
+        "y2": 715
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.5930725932121277,
+      "box": {
+        "x1": 232,
+        "y1": 503,
+        "x2": 320,
+        "y2": 566
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.5679455995559692,
+      "box": {
+        "x1": 614,
+        "y1": 456,
+        "x2": 664,
+        "y2": 500
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.5463456511497498,
+      "box": {
+        "x1": 799,
+        "y1": 482,
+        "x2": 881,
+        "y2": 564
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.5068075060844421,
+      "box": {
+        "x1": 427,
+        "y1": 527,
+        "x2": 517,
+        "y2": 605
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.5027714967727661,
+      "box": {
+        "x1": 703,
+        "y1": 495,
+        "x2": 762,
+        "y2": 549
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.465529203414917,
+      "box": {
+        "x1": 743,
+        "y1": 622,
+        "x2": 857,
+        "y2": 716
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.4492974281311035,
+      "box": {
+        "x1": 86,
+        "y1": 607,
+        "x2": 290,
+        "y2": 711
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.3917873501777649,
+      "box": {
+        "x1": 585,
+        "y1": 588,
+        "x2": 678,
+        "y2": 692
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.3693198263645172,
+      "box": {
+        "x1": 329,
+        "y1": 515,
+        "x2": 401,
+        "y2": 568
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.25138574838638306,
+      "box": {
+        "x1": 614,
+        "y1": 417,
+        "x2": 646,
+        "y2": 447
+      }
+    }
+  ],
+  "prompt_update": null,
+  "offline_video_frames": 3,
+  "final_health": {
+    "status": "ok",
+    "model": "yolov8n",
+    "quantization": "w8a8",
+    "accelerator": "rk3572",
+    "host": "rk3572",
+    "runtime": "rknn3-toolkit-lite 1.1.0",
+    "inference_count": 33,
+    "runtime_ms": 25.68,
+    "total_ms": 61.5,
+    "preview_enabled": true,
+    "preview_frames": 21,
+    "preview_error": ""
+  }
+}

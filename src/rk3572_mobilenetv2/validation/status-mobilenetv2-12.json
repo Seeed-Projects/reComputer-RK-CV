@@ -1,0 +1,32 @@
+{
+  "family": "mobilenetv2",
+  "variant": "mobilenetv2-12",
+  "started_at_utc": "2026-12-23T06:25:49.699157+00:00",
+  "status": "passed",
+  "platform": "rk3572",
+  "kernel": "6.12.81-vendor-rk35xx",
+  "python": "3.11.14",
+  "mode": "full",
+  "artifact_hashes": {
+    "mobilenetv2-12": {
+      ".rknn": "018ff703d12ee05fffc45d4c78fa4f40c78499f4d391450c6c9f56424230964a",
+      ".weight": "196535733ed9088ac5a3a32fe45c1965063512c885d0ae765e2210e8fe1f6e84"
+    }
+  },
+  "benchmark": {
+    "runtime_fps": 208.57039966329654,
+    "pipeline_fps": 26.39272530977197,
+    "runtime_p95_ms": 4.995274749921918,
+    "warmup": 5,
+    "frames": 30
+  },
+  "api": {
+    "snapshot": true,
+    "concurrent_identical_predictions": 8,
+    "mjpeg": true,
+    "invalid_threshold_status": 422,
+    "invalid_media_status": 400,
+    "offline_video_frames": 3
+  },
+  "finished_at_utc": "2026-12-23T06:25:57.492769+00:00"
+}

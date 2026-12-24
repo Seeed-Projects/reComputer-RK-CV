@@ -1,0 +1,98 @@
+{
+  "execution": "ONNX Runtime CPU sample comparison",
+  "hardware_inference": false,
+  "variant": "mobilenetv2-12",
+  "source": [
+    "model/sample.jpg"
+  ],
+  "inputs": {
+    "mobilenetv2-12": {
+      "onnx_sha256": "10c7eccc10d48a50265ed7904e00673690d56d1653a8e1e90a4b2b69e5add47a",
+      "outputs": [
+        "output"
+      ],
+      "ort": "1.22.1"
+    }
+  },
+  "image_sha256": "9cd9aa4f61a21d4cf4f1ee2fe48f5a1fbfe3fea6563d1969fab608aea1d7cd43",
+  "predictions": [
+    {
+      "class": "n03017168 chime, bell, gong",
+      "class_id": 494,
+      "confidence": 0.9845536947250366,
+      "rank": 1
+    },
+    {
+      "class": "n02939185 caldron, cauldron",
+      "class_id": 469,
+      "confidence": 0.006255446933209896,
+      "rank": 2
+    },
+    {
+      "class": "n04023962 punching bag, punch bag, punching ball, punchball",
+      "class_id": 747,
+      "confidence": 0.0014816727489233017,
+      "rank": 3
+    },
+    {
+      "class": "n02825657 bell cote, bell cot",
+      "class_id": 442,
+      "confidence": 0.0012562938500195742,
+      "rank": 4
+    },
+    {
+      "class": "n03764736 milk can",
+      "class_id": 653,
+      "confidence": 0.0011713464045897126,
+      "rank": 5
+    }
+  ],
+  "simulator_record_sha256": "24c98d03fd81a46d9e50cfbb7f7fc889b73394b9ceb9a5948dbabd4ac9caf7a3",
+  "comparison": {
+    "onnx": [
+      [
+        "n03017168 chime, bell, gong",
+        0.9845536947250366
+      ],
+      [
+        "n02939185 caldron, cauldron",
+        0.006255446933209896
+      ],
+      [
+        "n04023962 punching bag, punch bag, punching ball, punchball",
+        0.0014816727489233017
+      ],
+      [
+        "n02825657 bell cote, bell cot",
+        0.0012562938500195742
+      ],
+      [
+        "n03764736 milk can",
+        0.0011713464045897126
+      ]
+    ],
+    "simulator": [
+      [
+        "n03017168 chime, bell, gong",
+        0.9843226075172424
+      ],
+      [
+        "n02939185 caldron, cauldron",
+        0.007271747104823589
+      ],
+      [
+        "n02825657 bell cote, bell cot",
+        0.0014802728546783328
+      ],
+      [
+        "n03764736 milk can",
+        0.0012963840272277594
+      ],
+      [
+        "n04023962 punching bag, punch bag, punching ball, punchball",
+        0.000667872722260654
+      ]
+    ],
+    "same_first": true
+  }
+}

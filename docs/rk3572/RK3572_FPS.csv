@@ -1,0 +1,26 @@
+﻿项目,型号,板测及 Web,推理 FPS,全流程 FPS,推理 P95 (ms),RTSP 回放,独立上传
+MobileNetV2,mobilenetv2-12,通过,208.57,26.39,5.00,通过,通过
+QA-CLIP ViT-L/14,qaclip-vit-l14,通过,5.54,4.58,181.11,通过,通过
+RAFT-Stereo,raftstereo-eth3d-160x240,通过,2.94,1.27,579.84,—,—
+RAFT-Stereo,raftstereo-middlebury-160x240,通过,3.11,1.31,596.38,—,—
+RAFT-Stereo,raftstereo-sceneflow-160x240,通过,3.14,1.33,526.36,—,—
+RAFT-Stereo,raftstereo-realtime-160x240,通过,12.35,1.93,121.38,—,—
+ResNet50-v2,resnet50-v2-7,通过,98.06,23.88,10.66,通过,通过
+YOLO26,yolo26n,通过,48.09,12.43,23.91,通过,通过
+YOLO26,yolo26s,通过,34.20,11.29,36.50,通过,通过
+YOLO26,yolo26m,通过,15.44,7.97,65.20,通过,通过
+YOLO26 Pose,yolo26n-pose,通过,54.74,15.52,20.22,通过,通过
+YOLO26 Pose,yolo26s-pose,通过,33.50,13.23,31.69,通过,通过
+YOLO26 Pose,yolo26m-pose,通过,14.90,8.59,69.14,通过,通过
+YOLO26 Segment,yolo26n-seg,通过,28.35,3.38,42.21,通过,通过
+YOLO26 Segment,yolo26s-seg,通过,17.98,2.22,63.71,通过,通过
+YOLO26 Segment,yolo26m-seg,通过,8.46,1.92,122.04,通过,通过
+YOLOv5,yolov5n,通过,31.60,9.73,39.54,通过,通过
+YOLOv5,yolov5s,通过,25.58,9.12,41.96,通过,通过
+YOLOv5,yolov5m,通过,15.67,7.31,71.60,通过,通过
+YOLOv6,yolov6n,通过,62.36,14.86,17.04,通过,通过
+YOLOv6,yolov6s,通过,27.37,11.32,38.75,通过,通过
+YOLOv6,yolov6m,通过,15.59,7.57,74.15,通过,通过
+YOLOv8,yolov8n,通过,42.73,11.40,28.31,通过,通过
+YOLOv8,yolov8s,通过,30.29,10.17,34.75,通过,通过
+YOLOv8,yolov8m,通过,14.93,7.62,69.32,通过,通过

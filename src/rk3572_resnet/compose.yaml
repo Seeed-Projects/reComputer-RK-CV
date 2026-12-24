@@ -1,0 +1,10 @@
+services:
+  app:
+    image: rk3572-resnet:local
+    build:
+      context: .
+      dockerfile: ../../docker/rk3572/resnet.dockerfile
+    privileged: true
+    network_mode: host
+    environment:
+      MODEL_VARIANT: ${MODEL_VARIANT:-resnet50-v2-7}

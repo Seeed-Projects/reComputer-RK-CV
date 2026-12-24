@@ -1,0 +1,65 @@
+{
+  "execution": "ONNX Runtime CPU HTTP regression",
+  "hardware_inference": false,
+  "rknn_inference": false,
+  "browser_automation": false,
+  "family": "yolo26-pose",
+  "variant": "yolo26s-pose",
+  "mode": "offline",
+  "status": "passed",
+  "arguments": [
+    "--variant",
+    "yolo26s-pose",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "0",
+    "--camera_id",
+    "-1"
+  ],
+  "inputs": {
+    "yolo26s-pose": {
+      "onnx_sha256": "96d47bc4d1a5bd993505242c1c22dae4c75308a5571e8385c289b11a1f20e6b9",
+      "outputs": [
+        "/model.23/one2one_cv2.0/one2one_cv2.0.2/Conv_output_0",
+        "/model.23/one2one_cv3.0/one2one_cv3.0.2/Conv_output_0",
+        "/model.23/one2one_cv4_kpts.0/Conv_output_0",
+        "/model.23/one2one_cv2.1/one2one_cv2.1.2/Conv_output_0",
+        "/model.23/one2one_cv3.1/one2one_cv3.1.2/Conv_output_0",
+        "/model.23/one2one_cv4_kpts.1/Conv_output_0",
+        "/model.23/one2one_cv2.2/one2one_cv2.2.2/Conv_output_0",
+        "/model.23/one2one_cv3.2/one2one_cv3.2.2/Conv_output_0",
+        "/model.23/one2one_cv4_kpts.2/Conv_output_0"
+      ],
+      "ort": "1.22.1"
+    }
+  },
+  "service_sha256": "13dac8a787a7855e393d52e48705845c727f227190e59c018c817d5ab3f82d24",
+  "engine_sha256": "0fe7bdec3ac38eb3598ba8f67fa99e5fcf912d827004e98194772a38a6862971",
+  "ui_sha256": "9e737e1b991a70e6932fbcd8b4dd89c0bc38e48834e8abe84a40b6434bdaf880",
+  "index_html": true,
+  "health_ok": true,
+  "preview_enabled": false,
+  "disabled_feed_status": 409,
+  "disabled_snapshot_status": 503,
+  "missing_frame_status": 503,
+  "invalid_threshold_status": 422,
+  "invalid_image_status": 400,
+  "sample_class_ids": [
+    0
+  ],
+  "video_source": "video/test.mp4",
+  "video_frame_prediction": true,
+  "upload": true,
+  "listed": true,
+  "progress": 100,
+  "download": true,
+  "uploaded_frames": 5,
+  "decoded_frames": 5,
+  "output_hw": [
+    360,
+    640
+  ],
+  "downloaded_sha256": "d2301802fb329f12b2877e1bf1a79feba3ab7be4134883c1b6e71b26251f9e9e",
+  "source_video_sha256": "68bcfd7f986e9412dfafcc6d20c998c0441a74d5d3384bc276e71ec2558f2536"
+}

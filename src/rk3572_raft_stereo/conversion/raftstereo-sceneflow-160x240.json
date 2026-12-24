@@ -1,0 +1,55 @@
+{
+  "config": {
+    "target_platform": "rk3572",
+    "core_num": 1,
+    "quantized_dtype": "w8a8",
+    "quantized_algorithm": "normal",
+    "quantized_method": "channel",
+    "input_attrs": {
+      "image_left": {
+        "dtype": "uint8",
+        "layout": "NHWC"
+      },
+      "image_right": {
+        "dtype": "uint8",
+        "layout": "NHWC"
+      }
+    },
+    "mean_values": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "std_values": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ]
+  },
+  "do_quantization": true,
+  "outputs": null,
+  "onnx_sha256": "bbebfabf2c35c692b26e04cef4272478517800fbc3b07ff8fd2f7b80aef087c4",
+  "calibration_list_sha256": "c95a013e250fb8cfafbb984bb52e343236799d806b4748184e44dc817d00e2b9",
+  "name": "raftstereo-sceneflow-160x240",
+  "toolkit": "1.1.0",
+  "seconds": 69.473,
+  "hashes": [
+    "58d63c8d848d7123edf94bd86ab580b593e09a825499ea822d2beaf468e8487a",
+    "515cfd5a0faf8de7746a46345cadf82ad90fb9a52323967d176b833c47b8ef46"
+  ],
+  "calibration_samples": 20
+}

@@ -1,0 +1,29 @@
+{
+  "family": "raft-stereo",
+  "variant": "raftstereo-realtime-160x240",
+  "started_at_utc": "2026-12-23T06:49:24.883808+00:00",
+  "status": "passed",
+  "platform": "rk3572",
+  "kernel": "6.12.81-vendor-rk35xx",
+  "python": "3.11.14",
+  "mode": "full",
+  "artifact_hashes": {
+    "raftstereo-realtime-160x240": {
+      ".rknn": "613deee6a2e504788f5ba5dc173cee83d9c465517c3ca7002fa19b21728658f0",
+      ".weight": "47a20b8518fb53827967c8682353de1e2fca598b5b7c7b22ed53251327016c5c"
+    }
+  },
+  "benchmark": {
+    "runtime_fps": 12.346116796505529,
+    "pipeline_fps": 1.9298173717501896,
+    "runtime_p95_ms": 121.37520709984528,
+    "warmup": 5,
+    "frames": 30
+  },
+  "api": {
+    "paired_upload": true,
+    "sample_jpeg": true,
+    "missing_input_status": 422
+  },
+  "finished_at_utc": "2026-12-23T06:49:49.009030+00:00"
+}

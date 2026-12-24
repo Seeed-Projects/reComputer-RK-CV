@@ -1,0 +1,52 @@
+{
+  "config": {
+    "target_platform": "rk3572",
+    "core_num": 1,
+    "quantized_dtype": "w8a8",
+    "quantized_algorithm": "normal",
+    "quantized_method": "channel",
+    "input_attrs": {
+      "images": {
+        "dtype": "uint8",
+        "layout": "NHWC"
+      }
+    },
+    "mean_values": [
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "std_values": [
+      [
+        255,
+        255,
+        255
+      ]
+    ]
+  },
+  "do_quantization": true,
+  "outputs": [
+    "/model.23/one2one_cv2.0/one2one_cv2.0.2/Conv_output_0",
+    "/model.23/one2one_cv3.0/one2one_cv3.0.2/Conv_output_0",
+    "/model.23/one2one_cv4_kpts.0/Conv_output_0",
+    "/model.23/one2one_cv2.1/one2one_cv2.1.2/Conv_output_0",
+    "/model.23/one2one_cv3.1/one2one_cv3.1.2/Conv_output_0",
+    "/model.23/one2one_cv4_kpts.1/Conv_output_0",
+    "/model.23/one2one_cv2.2/one2one_cv2.2.2/Conv_output_0",
+    "/model.23/one2one_cv3.2/one2one_cv3.2.2/Conv_output_0",
+    "/model.23/one2one_cv4_kpts.2/Conv_output_0"
+  ],
+  "onnx_sha256": "cad0e54b058332732307602ab7df66c69cfa0fd9b274a58e59a6300cf2e004f6",
+  "calibration_list_sha256": "38baded273ef806c2eada442937523269e3f6474b88774aa96a9e828049c053f",
+  "name": "yolo26n-pose",
+  "toolkit": "1.1.0",
+  "seconds": 18.932,
+  "hashes": [
+    "d3b2ed9fdbd759ed6ba63327a3eb3a803d110b02671d29b03264a801742a3ffe",
+    "cc928f8efa701e45c53cb5d1c87171310c63b2689b58a405c31428a14dd90c3e"
+  ],
+  "calibration_samples": 20,
+  "checkpoint_sha256": "eb3bb8268828aeaf515cec23a4bfafd793944a86fe9af94ba7823609c14522a9"
+}

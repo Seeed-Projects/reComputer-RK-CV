@@ -1,0 +1,45 @@
+{
+  "mode": "native web RTSP loopback",
+  "first_health": {
+    "status": "ok",
+    "model": "qaclip-vit-l14",
+    "quantization": "w8a8",
+    "accelerator": "rk3572",
+    "host": "rk3572",
+    "runtime": "rknn3-toolkit-lite 1.1.0",
+    "inference_count": 1,
+    "runtime_ms": 181.07,
+    "total_ms": 198.64,
+    "preview_enabled": true,
+    "preview_frames": 1,
+    "preview_error": ""
+  },
+  "final_health": {
+    "status": "ok",
+    "model": "qaclip-vit-l14",
+    "quantization": "w8a8",
+    "accelerator": "rk3572",
+    "host": "rk3572",
+    "runtime": "rknn3-toolkit-lite 1.1.0",
+    "inference_count": 14,
+    "runtime_ms": 180.09,
+    "total_ms": 185.19,
+    "preview_enabled": true,
+    "preview_frames": 14,
+    "preview_error": ""
+  },
+  "snapshot_sha256": "786bd1f6c1e4f6bd100c0e3df6d9c4143e5f3232898f99fc26559ceac5b3ed7f",
+  "snapshot_changed": true,
+  "rtsp": "rtsp://127.0.0.1:37341/traffic",
+  "transport": "TCP interleaved",
+  "methods": [
+    "OPTIONS",
+    "DESCRIBE",
+    "SETUP",
+    "PLAY"
+  ],
+  "frames_sent": 134,
+  "source_sha256": "4b4f60ba4dcafcba893d8d5980941462bac8562cdb60a3075ad9c45fe9a2bb68",
+  "variant": "qaclip-vit-l14",
+  "status": "passed"
+}

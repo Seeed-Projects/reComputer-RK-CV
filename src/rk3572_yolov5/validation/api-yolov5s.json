@@ -1,0 +1,270 @@
+{
+  "health": {
+    "status": "ok",
+    "model": "yolov5s",
+    "quantization": "w8a8",
+    "accelerator": "rk3572",
+    "host": "rk3572",
+    "runtime": "rknn3-toolkit-lite 1.1.0",
+    "inference_count": 9,
+    "runtime_ms": 57.68,
+    "total_ms": 98.37,
+    "preview_enabled": true,
+    "preview_frames": 9,
+    "preview_error": ""
+  },
+  "snapshot": true,
+  "concurrent_identical_predictions": 8,
+  "invalid_threshold_status": 422,
+  "invalid_media_status": 400,
+  "mjpeg": true,
+  "predictions": [
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.8765860199928284,
+      "box": {
+        "x1": 908,
+        "y1": 631,
+        "x2": 1064,
+        "y2": 712
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.8428759574890137,
+      "box": {
+        "x1": 739,
+        "y1": 628,
+        "x2": 860,
+        "y2": 716
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.7803153991699219,
+      "box": {
+        "x1": 326,
+        "y1": 509,
+        "x2": 411,
+        "y2": 570
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.7604153156280518,
+      "box": {
+        "x1": 503,
+        "y1": 451,
+        "x2": 550,
+        "y2": 498
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.7566783428192139,
+      "box": {
+        "x1": 587,
+        "y1": 586,
+        "x2": 676,
+        "y2": 688
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.747404932975769,
+      "box": {
+        "x1": 423,
+        "y1": 533,
+        "x2": 522,
+        "y2": 602
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.731810986995697,
+      "box": {
+        "x1": 9,
+        "y1": 598,
+        "x2": 293,
+        "y2": 716
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.6922261118888855,
+      "box": {
+        "x1": 613,
+        "y1": 452,
+        "x2": 665,
+        "y2": 500
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.6778931617736816,
+      "box": {
+        "x1": 359,
+        "y1": 450,
+        "x2": 413,
+        "y2": 493
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.6305268406867981,
+      "box": {
+        "x1": 232,
+        "y1": 499,
+        "x2": 328,
+        "y2": 570
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.6289581656455994,
+      "box": {
+        "x1": 435,
+        "y1": 450,
+        "x2": 481,
+        "y2": 491
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.621161162853241,
+      "box": {
+        "x1": 226,
+        "y1": 378,
+        "x2": 260,
+        "y2": 406
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.5750404596328735,
+      "box": {
+        "x1": 745,
+        "y1": 445,
+        "x2": 788,
+        "y2": 486
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.5454056859016418,
+      "box": {
+        "x1": 700,
+        "y1": 485,
+        "x2": 761,
+        "y2": 547
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.5172011256217957,
+      "box": {
+        "x1": 799,
+        "y1": 492,
+        "x2": 883,
+        "y2": 566
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.46286818385124207,
+      "box": {
+        "x1": 798,
+        "y1": 496,
+        "x2": 881,
+        "y2": 568
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.43358713388442993,
+      "box": {
+        "x1": 1064,
+        "y1": 445,
+        "x2": 1121,
+        "y2": 482
+      }
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.3827451467514038,
+      "box": {
+        "x1": 125,
+        "y1": 491,
+        "x2": 146,
+        "y2": 542
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.34142255783081055,
+      "box": {
+        "x1": 537,
+        "y1": 394,
+        "x2": 576,
+        "y2": 446
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.33018073439598083,
+      "box": {
+        "x1": 720,
+        "y1": 409,
+        "x2": 752,
+        "y2": 436
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.3234448730945587,
+      "box": {
+        "x1": 188,
+        "y1": 368,
+        "x2": 215,
+        "y2": 387
+      }
+    }
+  ],
+  "prompt_update": null,
+  "offline_video_frames": 3,
+  "final_health": {
+    "status": "ok",
+    "model": "yolov5s",
+    "quantization": "w8a8",
+    "accelerator": "rk3572",
+    "host": "rk3572",
+    "runtime": "rknn3-toolkit-lite 1.1.0",
+    "inference_count": 32,
+    "runtime_ms": 42.23,
+    "total_ms": 83.16,
+    "preview_enabled": true,
+    "preview_frames": 20,
+    "preview_error": ""
+  }
+}

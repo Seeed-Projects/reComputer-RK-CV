@@ -1,0 +1,60 @@
+{
+  "execution": "macOS ONNX Runtime CPU HTTP regression",
+  "hardware_inference": false,
+  "rknn_inference": false,
+  "browser_automation": false,
+  "family": "resnet",
+  "variant": "resnet50-v2-7",
+  "mode": "offline",
+  "status": "passed",
+  "arguments": [
+    "--variant",
+    "resnet50-v2-7",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "0",
+    "--camera_id",
+    "-1"
+  ],
+  "inputs": {
+    "resnet50-v2-7": {
+      "onnx_sha256": "868b9232278efd4da8f10b9a99070eeaa983cd32ffbb2883b111219114242bb1",
+      "outputs": [
+        "resnetv24_dense0_fwd"
+      ],
+      "ort": "1.22.1"
+    }
+  },
+  "service_sha256": "b6151c623c6b1f3c1136a4cae5a13948e077cc33bdf6f0f87ee84ef274092612",
+  "engine_sha256": "0fe7bdec3ac38eb3598ba8f67fa99e5fcf912d827004e98194772a38a6862971",
+  "ui_sha256": "890e900cab3ae98264a6e879cc0c196a581fbebdfd66596973f46209ad43f6d1",
+  "index_html": true,
+  "health_ok": true,
+  "preview_enabled": false,
+  "disabled_feed_status": 409,
+  "disabled_snapshot_status": 503,
+  "missing_frame_status": 503,
+  "invalid_threshold_status": 422,
+  "invalid_image_status": 400,
+  "sample_class_ids": [
+    152,
+    154,
+    155,
+    254,
+    262
+  ],
+  "traffic_source": "video/test.mp4",
+  "video_frame_prediction": true,
+  "upload": true,
+  "listed": true,
+  "progress": 100,
+  "download": true,
+  "uploaded_frames": 5,
+  "decoded_frames": 5,
+  "output_hw": [
+    360,
+    640
+  ],
+  "downloaded_sha256": "399bd57a9f5cf0aed4a969f1159cde2e5e058bdf302c34d36717367a95163d25"
+}

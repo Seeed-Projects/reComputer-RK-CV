@@ -1,0 +1,215 @@
+{
+  "health": {
+    "status": "ok",
+    "model": "yolo26s",
+    "quantization": "w8a8",
+    "accelerator": "rk3572",
+    "host": "rk3572",
+    "runtime": "rknn3-toolkit-lite 1.1.0",
+    "inference_count": 7,
+    "runtime_ms": 29.49,
+    "total_ms": 60.08,
+    "preview_enabled": true,
+    "preview_frames": 6,
+    "preview_error": ""
+  },
+  "snapshot": true,
+  "concurrent_identical_predictions": 8,
+  "invalid_threshold_status": 422,
+  "invalid_media_status": 400,
+  "mjpeg": true,
+  "predictions": [
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.6469966769218445,
+      "box": {
+        "x1": 580,
+        "y1": 577,
+        "x2": 681,
+        "y2": 694
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.6469966769218445,
+      "box": {
+        "x1": 355,
+        "y1": 419,
+        "x2": 423,
+        "y2": 497
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.5779536366462708,
+      "box": {
+        "x1": 614,
+        "y1": 455,
+        "x2": 663,
+        "y2": 504
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.5751590728759766,
+      "box": {
+        "x1": 900,
+        "y1": 611,
+        "x2": 1070,
+        "y2": 719
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.5751590728759766,
+      "box": {
+        "x1": 328,
+        "y1": 508,
+        "x2": 411,
+        "y2": 574
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.5751590728759766,
+      "box": {
+        "x1": 89,
+        "y1": 606,
+        "x2": 287,
+        "y2": 718
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.5,
+      "box": {
+        "x1": 740,
+        "y1": 624,
+        "x2": 863,
+        "y2": 719
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.5,
+      "box": {
+        "x1": 12,
+        "y1": 588,
+        "x2": 188,
+        "y2": 711
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.5,
+      "box": {
+        "x1": 427,
+        "y1": 526,
+        "x2": 519,
+        "y2": 607
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.5,
+      "box": {
+        "x1": 698,
+        "y1": 495,
+        "x2": 766,
+        "y2": 551
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.5,
+      "box": {
+        "x1": 232,
+        "y1": 500,
+        "x2": 321,
+        "y2": 569
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.42484092712402344,
+      "box": {
+        "x1": 796,
+        "y1": 484,
+        "x2": 883,
+        "y2": 569
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.42204636335372925,
+      "box": {
+        "x1": 720,
+        "y1": 410,
+        "x2": 756,
+        "y2": 440
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.31303977966308594,
+      "box": {
+        "x1": 537,
+        "y1": 407,
+        "x2": 577,
+        "y2": 451
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.28724637627601624,
+      "box": {
+        "x1": 664,
+        "y1": 384,
+        "x2": 707,
+        "y2": 449
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.2802674472332001,
+      "box": {
+        "x1": 499,
+        "y1": 456,
+        "x2": 557,
+        "y2": 505
+      }
+    }
+  ],
+  "prompt_update": null,
+  "offline_video_frames": 3,
+  "final_health": {
+    "status": "ok",
+    "model": "yolo26s",
+    "quantization": "w8a8",
+    "accelerator": "rk3572",
+    "host": "rk3572",
+    "runtime": "rknn3-toolkit-lite 1.1.0",
+    "inference_count": 33,
+    "runtime_ms": 34.04,
+    "total_ms": 65.54,
+    "preview_enabled": true,
+    "preview_frames": 20,
+    "preview_error": ""
+  }
+}

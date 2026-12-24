@@ -1,0 +1,10 @@
+services:
+  app:
+    image: rk3572-raft-stereo:local
+    build:
+      context: .
+      dockerfile: ../../docker/rk3572/raft-stereo.dockerfile
+    privileged: true
+    network_mode: host
+    environment:
+      MODEL_VARIANT: ${MODEL_VARIANT:-raftstereo-eth3d-160x240}

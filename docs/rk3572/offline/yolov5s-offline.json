@@ -1,0 +1,61 @@
+{
+  "index_html": true,
+  "health_ok": true,
+  "preview_enabled": false,
+  "disabled_feed_status": 409,
+  "disabled_snapshot_status": 503,
+  "missing_frame_status": 503,
+  "invalid_threshold_status": 422,
+  "invalid_image_status": 400,
+  "sample_class_ids": [
+    0,
+    5
+  ],
+  "traffic_source": "video/test.mp4",
+  "video_frame_prediction": true,
+  "upload": true,
+  "listed": true,
+  "progress": 100,
+  "download": true,
+  "uploaded_frames": 5,
+  "decoded_frames": 5,
+  "output_hw": [
+    360,
+    640
+  ],
+  "downloaded_sha256": "a8d8e53c71e78a41b4a3c11ec08abb1db35b65e015f423202d532f7d744e94d5",
+  "status": "passed",
+  "camera_id": -1,
+  "variant": "yolov5s",
+  "family": "yolov5",
+  "execution": "RK3572 native Web upload",
+  "first_health": {
+    "status": "ok",
+    "model": "yolov5s",
+    "quantization": "w8a8",
+    "accelerator": "rk3572",
+    "host": "rk3572",
+    "runtime": "rknn3-toolkit-lite 1.1.0",
+    "inference_count": 0,
+    "runtime_ms": 0.0,
+    "total_ms": 0.0,
+    "preview_enabled": false,
+    "preview_frames": 0,
+    "preview_error": ""
+  },
+  "final_health": {
+    "status": "ok",
+    "model": "yolov5s",
+    "quantization": "w8a8",
+    "accelerator": "rk3572",
+    "host": "rk3572",
+    "runtime": "rknn3-toolkit-lite 1.1.0",
+    "inference_count": 7,
+    "runtime_ms": 39.24,
+    "total_ms": 72.56,
+    "preview_enabled": false,
+    "preview_frames": 0,
+    "preview_error": ""
+  },
+  "source_sha256": "4b4f60ba4dcafcba893d8d5980941462bac8562cdb60a3075ad9c45fe9a2bb68"
+}

@@ -1,0 +1,226 @@
+{
+  "health": {
+    "status": "ok",
+    "model": "yolov5n",
+    "quantization": "w8a8",
+    "accelerator": "rk3572",
+    "host": "rk3572",
+    "runtime": "rknn3-toolkit-lite 1.1.0",
+    "inference_count": 6,
+    "runtime_ms": 63.19,
+    "total_ms": 142.43,
+    "preview_enabled": true,
+    "preview_frames": 5,
+    "preview_error": ""
+  },
+  "snapshot": true,
+  "concurrent_identical_predictions": 8,
+  "invalid_threshold_status": 422,
+  "invalid_media_status": 400,
+  "mjpeg": true,
+  "predictions": [
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.7642138600349426,
+      "box": {
+        "x1": 912,
+        "y1": 627,
+        "x2": 1066,
+        "y2": 718
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.6350173354148865,
+      "box": {
+        "x1": 615,
+        "y1": 453,
+        "x2": 664,
+        "y2": 500
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.6285890936851501,
+      "box": {
+        "x1": 745,
+        "y1": 612,
+        "x2": 866,
+        "y2": 718
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.5787928700447083,
+      "box": {
+        "x1": 801,
+        "y1": 486,
+        "x2": 884,
+        "y2": 564
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.5429912209510803,
+      "box": {
+        "x1": 591,
+        "y1": 591,
+        "x2": 687,
+        "y2": 694
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.5417896509170532,
+      "box": {
+        "x1": 234,
+        "y1": 503,
+        "x2": 324,
+        "y2": 568
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.5307959318161011,
+      "box": {
+        "x1": 329,
+        "y1": 509,
+        "x2": 403,
+        "y2": 573
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.4960554242134094,
+      "box": {
+        "x1": 13,
+        "y1": 595,
+        "x2": 285,
+        "y2": 717
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.4761245846748352,
+      "box": {
+        "x1": 701,
+        "y1": 487,
+        "x2": 762,
+        "y2": 546
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.44647446274757385,
+      "box": {
+        "x1": 426,
+        "y1": 525,
+        "x2": 513,
+        "y2": 613
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.4376470744609833,
+      "box": {
+        "x1": 363,
+        "y1": 448,
+        "x2": 418,
+        "y2": 495
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.4033218324184418,
+      "box": {
+        "x1": 745,
+        "y1": 448,
+        "x2": 792,
+        "y2": 489
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.38754332065582275,
+      "box": {
+        "x1": 426,
+        "y1": 444,
+        "x2": 480,
+        "y2": 492
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.3780853748321533,
+      "box": {
+        "x1": 500,
+        "y1": 454,
+        "x2": 553,
+        "y2": 507
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.3486659526824951,
+      "box": {
+        "x1": 533,
+        "y1": 400,
+        "x2": 580,
+        "y2": 452
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.2744329273700714,
+      "box": {
+        "x1": 471,
+        "y1": 381,
+        "x2": 527,
+        "y2": 434
+      }
+    },
+    {
+      "class": "train",
+      "class_id": 6,
+      "confidence": 0.26860442757606506,
+      "box": {
+        "x1": 1029,
+        "y1": 465,
+        "x2": 1280,
+        "y2": 708
+      }
+    }
+  ],
+  "prompt_update": null,
+  "offline_video_frames": 3,
+  "final_health": {
+    "status": "ok",
+    "model": "yolov5n",
+    "quantization": "w8a8",
+    "accelerator": "rk3572",
+    "host": "rk3572",
+    "runtime": "rknn3-toolkit-lite 1.1.0",
+    "inference_count": 30,
+    "runtime_ms": 40.8,
+    "total_ms": 79.72,
+    "preview_enabled": true,
+    "preview_frames": 18,
+    "preview_error": ""
+  }
+}

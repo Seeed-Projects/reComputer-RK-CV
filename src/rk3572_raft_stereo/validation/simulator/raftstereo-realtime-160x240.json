@@ -1,0 +1,38 @@
+{
+  "variant": "raftstereo-realtime-160x240",
+  "family": "raft-stereo",
+  "execution": "macOS arm64 RKNN3 Toolkit 1.1.0 simulator",
+  "hardware_inference": false,
+  "quantization": "w8a8",
+  "target": "rk3572",
+  "source": [
+    "xt_left.jpg",
+    "xt_right.jpg"
+  ],
+  "artifacts": {
+    "raftstereo-realtime-160x240": {
+      "onnx_sha256": "eab432fa99ed0d989f01d440ccc90aad19ad6f9901dc9b7dc5deafa95b06e428",
+      "packaged_sha256": [
+        "613deee6a2e504788f5ba5dc173cee83d9c465517c3ca7002fa19b21728658f0",
+        "47a20b8518fb53827967c8682353de1e2fca598b5b7c7b22ed53251327016c5c"
+      ],
+      "load_rknn_ok": true,
+      "rebuild_sha256": [
+        "613deee6a2e504788f5ba5dc173cee83d9c465517c3ca7002fa19b21728658f0",
+        "47a20b8518fb53827967c8682353de1e2fca598b5b7c7b22ed53251327016c5c"
+      ],
+      "weight_identical": true,
+      "rknn_identical": true
+    }
+  },
+  "classes": [],
+  "predictions": [
+    {
+      "kind": "disparity",
+      "minimum": -35.33159637451172,
+      "maximum": 0.28378793597221375,
+      "valid_fraction": 1.0
+    }
+  ],
+  "status": "passed"
+}

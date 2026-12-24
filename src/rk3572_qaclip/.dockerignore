@@ -1,0 +1,11 @@
+**/__pycache__/
+*.pyc
+workspace/
+*.log
+validation/
+conversion/
+source/
+*.md
+model/*.onnx
+model/*.pt
+model/qaclip-vision.weight

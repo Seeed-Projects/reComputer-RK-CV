@@ -1,0 +1,29 @@
+{
+  "family": "raft-stereo",
+  "variant": "raftstereo-middlebury-160x240",
+  "started_at_utc": "2026-12-23T06:48:09.416515+00:00",
+  "status": "passed",
+  "platform": "rk3572",
+  "kernel": "6.12.81-vendor-rk35xx",
+  "python": "3.11.14",
+  "mode": "full",
+  "artifact_hashes": {
+    "raftstereo-middlebury-160x240": {
+      ".rknn": "3acc69b6acb168820b9493ee90df32e9e94635ecacd3295f1a426c13fdad4cff",
+      ".weight": "a7bafad4d3a14ad1255af591ad48d717a72e5165553d52f04b47ccce18ec8fe4"
+    }
+  },
+  "benchmark": {
+    "runtime_fps": 3.11444519648738,
+    "pipeline_fps": 1.3085015420864499,
+    "runtime_p95_ms": 596.3767502498056,
+    "warmup": 5,
+    "frames": 30
+  },
+  "api": {
+    "paired_upload": true,
+    "sample_jpeg": true,
+    "missing_input_status": 422
+  },
+  "finished_at_utc": "2026-12-23T06:48:43.100767+00:00"
+}

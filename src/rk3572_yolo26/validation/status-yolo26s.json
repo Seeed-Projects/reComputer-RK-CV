@@ -1,0 +1,32 @@
+{
+  "family": "yolo26",
+  "variant": "yolo26s",
+  "started_at_utc": "2026-12-23T06:15:59.303490+00:00",
+  "status": "passed",
+  "platform": "rk3572",
+  "kernel": "6.12.81-vendor-rk35xx",
+  "python": "3.11.14",
+  "mode": "full",
+  "artifact_hashes": {
+    "yolo26s": {
+      ".rknn": "7de0e7f563be5bbff4b0d2da8925f762e029c4d31c20dde198e2f1e9434555df",
+      ".weight": "2b94ff751d41b740fdd747a5060c3048e099aa61eb629063e3f456c8ef76161a"
+    }
+  },
+  "benchmark": {
+    "runtime_fps": 34.201470513410555,
+    "pipeline_fps": 11.285563561637039,
+    "runtime_p95_ms": 36.50222470004108,
+    "warmup": 5,
+    "frames": 30
+  },
+  "api": {
+    "snapshot": true,
+    "concurrent_identical_predictions": 8,
+    "mjpeg": true,
+    "invalid_threshold_status": 422,
+    "invalid_media_status": 400,
+    "offline_video_frames": 3
+  },
+  "finished_at_utc": "2026-12-23T06:16:13.232754+00:00"
+}

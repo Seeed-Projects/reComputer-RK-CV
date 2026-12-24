@@ -1,0 +1,98 @@
+{
+  "execution": "ONNX Runtime CPU sample comparison",
+  "hardware_inference": false,
+  "variant": "resnet50-v2-7",
+  "source": [
+    "model/sample.jpg"
+  ],
+  "inputs": {
+    "resnet50-v2-7": {
+      "onnx_sha256": "868b9232278efd4da8f10b9a99070eeaa983cd32ffbb2883b111219114242bb1",
+      "outputs": [
+        "resnetv24_dense0_fwd"
+      ],
+      "ort": "1.22.1"
+    }
+  },
+  "image_sha256": "dad6c996037922a34f93198e36aa48464a58370bc01ff6574084091d41931e9f",
+  "predictions": [
+    {
+      "class": "n02086240 Shih-Tzu",
+      "class_id": 155,
+      "confidence": 0.7621824145317078,
+      "rank": 1
+    },
+    {
+      "class": "n02086079 Pekinese, Pekingese, Peke",
+      "class_id": 154,
+      "confidence": 0.20477545261383057,
+      "rank": 2
+    },
+    {
+      "class": "n02112706 Brabancon griffon",
+      "class_id": 262,
+      "confidence": 0.01609768345952034,
+      "rank": 3
+    },
+    {
+      "class": "n02110958 pug, pug-dog",
+      "class_id": 254,
+      "confidence": 0.004329443909227848,
+      "rank": 4
+    },
+    {
+      "class": "n02085782 Japanese spaniel",
+      "class_id": 152,
+      "confidence": 0.0027811131440103054,
+      "rank": 5
+    }
+  ],
+  "simulator_record_sha256": "947051cba241a1fd1a606bcc2f85f765b5a0c1f322369531e07cf8cbea43fe7b",
+  "comparison": {
+    "onnx": [
+      [
+        "n02086240 Shih-Tzu",
+        0.7621824145317078
+      ],
+      [
+        "n02086079 Pekinese, Pekingese, Peke",
+        0.20477545261383057
+      ],
+      [
+        "n02112706 Brabancon griffon",
+        0.01609768345952034
+      ],
+      [
+        "n02110958 pug, pug-dog",
+        0.004329443909227848
+      ],
+      [
+        "n02085782 Japanese spaniel",
+        0.0027811131440103054
+      ]
+    ],
+    "simulator": [
+      [
+        "n02086240 Shih-Tzu",
+        0.8403458595275879
+      ],
+      [
+        "n02086079 Pekinese, Pekingese, Peke",
+        0.1381342113018036
+      ],
+      [
+        "n02112706 Brabancon griffon",
+        0.011536817997694016
+      ],
+      [
+        "n02085782 Japanese spaniel",
+        0.002660471946001053
+      ],
+      [
+        "n02110958 pug, pug-dog",
+        0.002122946549206972
+      ]
+    ],
+    "same_first": true
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "execution": "macOS ONNX Runtime CPU HTTP regression",
+  "hardware_inference": false,
+  "rknn_inference": false,
+  "browser_automation": false,
+  "family": "yolov5",
+  "variant": "yolov5m",
+  "mode": "offline",
+  "status": "passed",
+  "arguments": [
+    "--variant",
+    "yolov5m",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "0",
+    "--camera_id",
+    "-1"
+  ],
+  "inputs": {
+    "yolov5m": {
+      "onnx_sha256": "c12bf6352180e404db490097f596acbf5f14076cc5949995d9c1b218bfbe2d85",
+      "outputs": [
+        "output0",
+        "460",
+        "462"
+      ],
+      "ort": "1.22.1"
+    }
+  },
+  "service_sha256": "e51fe11575e62751514e128cded77c2849779865b1614d7d0cef0d947e92b3cc",
+  "engine_sha256": "0fe7bdec3ac38eb3598ba8f67fa99e5fcf912d827004e98194772a38a6862971",
+  "ui_sha256": "6beefa4c461f0b189bc0c3623b787e11db39449806835d8cbe3b0feddc1c3916",
+  "index_html": true,
+  "health_ok": true,
+  "preview_enabled": false,
+  "disabled_feed_status": 409,
+  "disabled_snapshot_status": 503,
+  "missing_frame_status": 503,
+  "invalid_threshold_status": 422,
+  "invalid_image_status": 400,
+  "sample_class_ids": [
+    0,
+    5
+  ],
+  "traffic_source": "video/test.mp4",
+  "video_frame_prediction": true,
+  "upload": true,
+  "listed": true,
+  "progress": 100,
+  "download": true,
+  "uploaded_frames": 5,
+  "decoded_frames": 5,
+  "output_hw": [
+    360,
+    640
+  ],
+  "downloaded_sha256": "6f0c6b6a3dc500fb386108dbf8582240d30593ba08f6f804266896808d69ace9"
+}

@@ -1,0 +1,122 @@
+{
+  "execution": "ONNX Runtime CPU sample comparison",
+  "hardware_inference": false,
+  "variant": "yolov6n",
+  "source": [
+    "model/sample.jpg"
+  ],
+  "inputs": {
+    "yolov6n": {
+      "onnx_sha256": "fe2eed9e6f3e0f66acfd5a9a3eaf257664208e91df093ec6437eb2a94cd7fd95",
+      "outputs": [
+        "outputs",
+        "281",
+        "287",
+        "294",
+        "299",
+        "305",
+        "312",
+        "317",
+        "323"
+      ],
+      "ort": "1.22.1"
+    }
+  },
+  "image_sha256": "ebbdff0baae51b52c4e0c0af8331a99682ca4c5a6af8eeb817f6a7dffcfbfec0",
+  "predictions": [
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.9501503109931946,
+      "box": {
+        "x1": 95,
+        "y1": 137,
+        "x2": 551,
+        "y2": 436
+      }
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.9360637664794922,
+      "box": {
+        "x1": 109,
+        "y1": 236,
+        "x2": 223,
+        "y2": 535
+      }
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.9295475482940674,
+      "box": {
+        "x1": 212,
+        "y1": 240,
+        "x2": 285,
+        "y2": 510
+      }
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.9105633497238159,
+      "box": {
+        "x1": 478,
+        "y1": 230,
+        "x2": 559,
+        "y2": 521
+      }
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.4714527428150177,
+      "box": {
+        "x1": 79,
+        "y1": 326,
+        "x2": 119,
+        "y2": 515
+      }
+    },
+    {
+      "class": "stop sign",
+      "class_id": 11,
+      "confidence": 0.357881635427475,
+      "box": {
+        "x1": 80,
+        "y1": 150,
+        "x2": 99,
+        "y2": 193
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.3183763027191162,
+      "box": {
+        "x1": 81,
+        "y1": 192,
+        "x2": 104,
+        "y2": 337
+      }
+    }
+  ],
+  "simulator_record_sha256": "1a68a5a6ecc87027184d7c7a1a0c319b37a05d9b6af89dda82eab0d98afa4436",
+  "comparison": {
+    "onnx_boxes": 7,
+    "simulator_boxes": 7,
+    "matched": 7,
+    "iou": [
+      0.9967,
+      0.9864,
+      0.9827,
+      0.9811,
+      0.9771,
+      0.9767,
+      0.9647
+    ],
+    "onnx_only": [],
+    "simulator_only": []
+  }
+}

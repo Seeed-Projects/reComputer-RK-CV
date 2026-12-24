@@ -306,3 +306,24 @@ QAClip 先缓存文本向量并释放文本编码器，再运行视觉编码器�
 专用工作流 `.github/workflows/docker-build-rv182x.yml` 在 push 后构建全部 11 个模型，支持通过 workflow_dispatch 手动选择单个模型。
 
 RK182x 模型现在共享含固件、驱动和 proxy 初始化的基础镜像，详见[运行时说明](runtime/rv182x-rk3588/README.md)。默认不自动刷写固件，恢复需要明确授权。
+
+<!-- rk3572-cv:start -->
+## RK3572 · RKNN3
+
+内置 NPU · INT8 W8A8 · RKNN3 Lite 1.1.0。使用[原生运行环境](runtime/rk3572/README.md)和各项目的板端命令。[查看 ARM64 镜像构建记录](https://github.com/Seeed-Projects/reComputer-RK-CV/actions/workflows/docker-build-rk3572.yml)。
+
+| 项目 | 型号 |
+|---|---|
+| [MobileNetV2](src/rk3572_mobilenetv2/README_zh.md) | `mobilenetv2-12` |
+| [QA-CLIP ViT-L/14](src/rk3572_qaclip/README_zh.md) | `qaclip-vit-l14` |
+| [RAFT-Stereo](src/rk3572_raft_stereo/README_zh.md) | `raftstereo-eth3d-160x240`, `raftstereo-middlebury-160x240`, `raftstereo-sceneflow-160x240`, `raftstereo-realtime-160x240` |
+| [ResNet50-v2](src/rk3572_resnet/README_zh.md) | `resnet50-v2-7` |
+| [YOLO26](src/rk3572_yolo26/README_zh.md) | `yolo26n`, `yolo26s`, `yolo26m` |
+| [YOLO26 Pose](src/rk3572_yolo26_pose/README_zh.md) | `yolo26n-pose`, `yolo26s-pose`, `yolo26m-pose` |
+| [YOLO26 Segment](src/rk3572_yolo26_segment/README_zh.md) | `yolo26n-seg`, `yolo26s-seg`, `yolo26m-seg` |
+| [YOLOv5](src/rk3572_yolov5/README_zh.md) | `yolov5n`, `yolov5s`, `yolov5m` |
+| [YOLOv6](src/rk3572_yolov6/README_zh.md) | `yolov6n`, `yolov6s`, `yolov6m` |
+| [YOLOv8](src/rk3572_yolov8/README_zh.md) | `yolov8n`, `yolov8s`, `yolov8m` |
+
+[板端验收与复测](docs/rk3572/ACCEPTANCE_zh.md)
+<!-- rk3572-cv:end -->

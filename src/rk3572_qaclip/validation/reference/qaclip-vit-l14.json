@@ -1,0 +1,147 @@
+{
+  "execution": "ONNX Runtime CPU sample comparison",
+  "hardware_inference": false,
+  "variant": "qaclip-vit-l14",
+  "source": [
+    "video/test.mp4 frame 0"
+  ],
+  "inputs": {
+    "qaclip-text": {
+      "onnx_sha256": "13c75fe0f32cbf8af3580048ed29cdd74fb1224c878ed1fcc33a853b7fc94cd4",
+      "outputs": [
+        "text_features"
+      ],
+      "ort": "1.22.1"
+    },
+    "qaclip-vision": {
+      "onnx_sha256": "a93fe02b4edea824a06c92d12a83b07d14ec4dc2d31b949c07e779a99ed61ea0",
+      "outputs": [
+        "image_features"
+      ],
+      "ort": "1.22.1"
+    }
+  },
+  "image_sha256": "0b28542b5dd2bedbaed6b101de9a25ec74bd5879b82161add86a8bac909d60a9",
+  "predictions": [
+    {
+      "class": "一条公路",
+      "class_id": 6,
+      "confidence": 0.4906541407108307,
+      "cosine_similarity": 0.3010123372077942
+    },
+    {
+      "class": "一辆汽车",
+      "class_id": 0,
+      "confidence": 0.31165575981140137,
+      "cosine_similarity": 0.2964736819267273
+    },
+    {
+      "class": "一个行人",
+      "class_id": 5,
+      "confidence": 0.15011990070343018,
+      "cosine_similarity": 0.2891686260700226
+    },
+    {
+      "class": "一辆公交车",
+      "class_id": 2,
+      "confidence": 0.03223352134227753,
+      "cosine_similarity": 0.27378353476524353
+    },
+    {
+      "class": "一辆卡车",
+      "class_id": 1,
+      "confidence": 0.011393057182431221,
+      "cosine_similarity": 0.2633829414844513
+    },
+    {
+      "class": "一辆摩托车",
+      "class_id": 3,
+      "confidence": 0.0025539298076182604,
+      "cosine_similarity": 0.24842840433120728
+    },
+    {
+      "class": "一辆自行车",
+      "class_id": 4,
+      "confidence": 0.0007505511166527867,
+      "cosine_similarity": 0.23618194460868835
+    },
+    {
+      "class": "一栋房子",
+      "class_id": 7,
+      "confidence": 0.00063922512345016,
+      "cosine_similarity": 0.23457634449005127
+    }
+  ],
+  "simulator_record_sha256": "283dd2f81494250588d1c46da4ffbcb2615ad9eaaa480d0130d142543decb14c",
+  "comparison": {
+    "onnx": [
+      [
+        "一条公路",
+        0.4906541407108307
+      ],
+      [
+        "一辆汽车",
+        0.31165575981140137
+      ],
+      [
+        "一个行人",
+        0.15011990070343018
+      ],
+      [
+        "一辆公交车",
+        0.03223352134227753
+      ],
+      [
+        "一辆卡车",
+        0.011393057182431221
+      ],
+      [
+        "一辆摩托车",
+        0.0025539298076182604
+      ],
+      [
+        "一辆自行车",
+        0.0007505511166527867
+      ],
+      [
+        "一栋房子",
+        0.00063922512345016
+      ]
+    ],
+    "simulator": [
+      [
+        "一条公路",
+        0.34522414207458496
+      ],
+      [
+        "一栋房子",
+        0.2232930213212967
+      ],
+      [
+        "一辆卡车",
+        0.21900002658367157
+      ],
+      [
+        "一辆自行车",
+        0.14798399806022644
+      ],
+      [
+        "一辆汽车",
+        0.03152846917510033
+      ],
+      [
+        "一个行人",
+        0.027048606425523758
+      ],
+      [
+        "一辆摩托车",
+        0.005374947562813759
+      ],
+      [
+        "一辆公交车",
+        0.0005467684823088348
+      ]
+    ],
+    "same_first": true
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "variant": "yolov6m",
+  "family": "yolov6",
+  "execution": "macOS arm64 RKNN3 Toolkit 1.1.0 simulator",
+  "hardware_inference": false,
+  "quantization": "w8a8",
+  "target": "rk3572",
+  "source": [
+    "model/sample.jpg"
+  ],
+  "artifacts": {
+    "yolov6m": {
+      "onnx_sha256": "e0fa7e3f0508802a110f14f477ca23666df4ed3182bc63ef1abab8271f635408",
+      "packaged_sha256": [
+        "1ee462a2fa34f33adcca0b45ddbd6cead76c768eea974cd6b434b3f3916700b3",
+        "f12e7ddac0af7d2f092d3742d0a60bb161e9d5d8b208dace122e0819d4ad448e"
+      ],
+      "load_rknn_ok": true,
+      "rebuild_sha256": [
+        "1ee462a2fa34f33adcca0b45ddbd6cead76c768eea974cd6b434b3f3916700b3",
+        "f12e7ddac0af7d2f092d3742d0a60bb161e9d5d8b208dace122e0819d4ad448e"
+      ],
+      "weight_identical": true,
+      "rknn_identical": true
+    }
+  },
+  "classes": [
+    0,
+    5,
+    27
+  ],
+  "predictions": [
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.9344279766082764,
+      "box": {
+        "x1": 87,
+        "y1": 136,
+        "x2": 554,
+        "y2": 437
+      }
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.9194170832633972,
+      "box": {
+        "x1": 475,
+        "y1": 234,
+        "x2": 559,
+        "y2": 522
+      }
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.9194170832633972,
+      "box": {
+        "x1": 108,
+        "y1": 236,
+        "x2": 226,
+        "y2": 535
+      }
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.9001203775405884,
+      "box": {
+        "x1": 211,
+        "y1": 241,
+        "x2": 284,
+        "y2": 511
+      }
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.529050350189209,
+      "box": {
+        "x1": 79,
+        "y1": 326,
+        "x2": 126,
+        "y2": 516
+      }
+    },
+    {
+      "class": "tie",
+      "class_id": 27,
+      "confidence": 0.2664196193218231,
+      "box": {
+        "x1": 160,
+        "y1": 280,
+        "x2": 168,
+        "y2": 300
+      }
+    }
+  ],
+  "status": "passed"
+}

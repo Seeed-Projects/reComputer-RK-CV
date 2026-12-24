@@ -1,0 +1,45 @@
+{
+  "mode": "native web RTSP loopback",
+  "first_health": {
+    "status": "ok",
+    "model": "yolo26n-pose",
+    "quantization": "w8a8",
+    "accelerator": "rk3572",
+    "host": "rk3572",
+    "runtime": "rknn3-toolkit-lite 1.1.0",
+    "inference_count": 1,
+    "runtime_ms": 26.25,
+    "total_ms": 61.05,
+    "preview_enabled": true,
+    "preview_frames": 1,
+    "preview_error": ""
+  },
+  "final_health": {
+    "status": "ok",
+    "model": "yolo26n-pose",
+    "quantization": "w8a8",
+    "accelerator": "rk3572",
+    "host": "rk3572",
+    "runtime": "rknn3-toolkit-lite 1.1.0",
+    "inference_count": 13,
+    "runtime_ms": 17.78,
+    "total_ms": 35.99,
+    "preview_enabled": true,
+    "preview_frames": 13,
+    "preview_error": ""
+  },
+  "snapshot_sha256": "15c680f159458b828bad15e24b4e99048018b8892f55b65c4148dd32e88a8877",
+  "snapshot_changed": true,
+  "rtsp": "rtsp://127.0.0.1:51601/traffic",
+  "transport": "TCP interleaved",
+  "methods": [
+    "OPTIONS",
+    "DESCRIBE",
+    "SETUP",
+    "PLAY"
+  ],
+  "frames_sent": 58,
+  "source_sha256": "68bcfd7f986e9412dfafcc6d20c998c0441a74d5d3384bc276e71ec2558f2536",
+  "variant": "yolo26n-pose",
+  "status": "passed"
+}

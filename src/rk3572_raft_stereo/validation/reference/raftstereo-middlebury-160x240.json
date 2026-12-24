@@ -1,0 +1,40 @@
+{
+  "execution": "ONNX Runtime CPU sample comparison",
+  "hardware_inference": false,
+  "variant": "raftstereo-middlebury-160x240",
+  "source": [
+    "xt_left.jpg",
+    "xt_right.jpg"
+  ],
+  "inputs": {
+    "raftstereo-middlebury-160x240": {
+      "onnx_sha256": "ac9f418c5bf5860980d7df17e3de39fb8ff4095bd47349750c9a4955de0612b7",
+      "outputs": [
+        "disp"
+      ],
+      "ort": "1.22.1"
+    }
+  },
+  "image_sha256": "6bacac8c09dd82fd3905b5773ca453a313c131c82d3e8dda124ff33e0b316fb3",
+  "predictions": [
+    {
+      "kind": "disparity",
+      "minimum": -148.4584503173828,
+      "maximum": 1.5771739482879639,
+      "valid_fraction": 1.0
+    }
+  ],
+  "simulator_record_sha256": "42ab988330ecbc498e10ec4c9440f05a21ff704e8bfcc49bfc088f5e0913d43b",
+  "comparison": {
+    "onnx": {
+      "minimum": -148.4584503173828,
+      "maximum": 1.5771739482879639,
+      "valid_fraction": 1.0
+    },
+    "simulator": {
+      "minimum": -143.92849731445312,
+      "maximum": 0.0,
+      "valid_fraction": 1.0
+    }
+  }
+}

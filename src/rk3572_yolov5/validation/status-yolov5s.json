@@ -1,0 +1,32 @@
+{
+  "family": "yolov5",
+  "variant": "yolov5s",
+  "started_at_utc": "2026-12-23T06:37:11.711671+00:00",
+  "status": "passed",
+  "platform": "rk3572",
+  "kernel": "6.12.81-vendor-rk35xx",
+  "python": "3.11.14",
+  "mode": "full",
+  "artifact_hashes": {
+    "yolov5s": {
+      ".rknn": "3736190b05c5dc7f7c9d955aee25530d0f4aa6f54ee250e139a57af105cd68f4",
+      ".weight": "a33d2e4c6c57c302344c2ab033f648a475cb876210bd90aebad7f20a0395d68d"
+    }
+  },
+  "benchmark": {
+    "runtime_fps": 25.58182902632807,
+    "pipeline_fps": 9.115782207065584,
+    "runtime_p95_ms": 41.961416549884234,
+    "warmup": 5,
+    "frames": 30
+  },
+  "api": {
+    "snapshot": true,
+    "concurrent_identical_predictions": 8,
+    "mjpeg": true,
+    "invalid_threshold_status": 422,
+    "invalid_media_status": 400,
+    "offline_video_frames": 3
+  },
+  "finished_at_utc": "2026-12-23T06:37:23.604132+00:00"
+}

@@ -1,0 +1,226 @@
+{
+  "health": {
+    "status": "ok",
+    "model": "yolo26m",
+    "quantization": "w8a8",
+    "accelerator": "rk3572",
+    "host": "rk3572",
+    "runtime": "rknn3-toolkit-lite 1.1.0",
+    "inference_count": 7,
+    "runtime_ms": 81.37,
+    "total_ms": 112.93,
+    "preview_enabled": true,
+    "preview_frames": 7,
+    "preview_error": ""
+  },
+  "snapshot": true,
+  "concurrent_identical_predictions": 8,
+  "invalid_threshold_status": 422,
+  "invalid_media_status": 400,
+  "mjpeg": true,
+  "predictions": [
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.8240088820457458,
+      "box": {
+        "x1": 742,
+        "y1": 622,
+        "x2": 859,
+        "y2": 717
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.7223407626152039,
+      "box": {
+        "x1": 229,
+        "y1": 381,
+        "x2": 260,
+        "y2": 403
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.6172875761985779,
+      "box": {
+        "x1": 321,
+        "y1": 508,
+        "x2": 410,
+        "y2": 572
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.5397534966468811,
+      "box": {
+        "x1": 699,
+        "y1": 495,
+        "x2": 761,
+        "y2": 546
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.5397534966468811,
+      "box": {
+        "x1": 434,
+        "y1": 448,
+        "x2": 488,
+        "y2": 487
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.5,
+      "box": {
+        "x1": 582,
+        "y1": 597,
+        "x2": 680,
+        "y2": 690
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.5,
+      "box": {
+        "x1": 429,
+        "y1": 526,
+        "x2": 517,
+        "y2": 604
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.5,
+      "box": {
+        "x1": 236,
+        "y1": 504,
+        "x2": 316,
+        "y2": 566
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.4234199821949005,
+      "box": {
+        "x1": 902,
+        "y1": 615,
+        "x2": 1064,
+        "y2": 717
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.4234199821949005,
+      "box": {
+        "x1": 353,
+        "y1": 418,
+        "x2": 426,
+        "y2": 503
+      }
+    },
+    {
+      "class": "truck",
+      "class_id": 7,
+      "confidence": 0.3503504693508148,
+      "box": {
+        "x1": 794,
+        "y1": 484,
+        "x2": 882,
+        "y2": 565
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.3458341360092163,
+      "box": {
+        "x1": 614,
+        "y1": 452,
+        "x2": 662,
+        "y2": 499
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.3107207417488098,
+      "box": {
+        "x1": 800,
+        "y1": 503,
+        "x2": 879,
+        "y2": 563
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.3107207417488098,
+      "box": {
+        "x1": 502,
+        "y1": 451,
+        "x2": 557,
+        "y2": 498
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.28368639945983887,
+      "box": {
+        "x1": 13,
+        "y1": 585,
+        "x2": 187,
+        "y2": 712
+      }
+    },
+    {
+      "class": "truck",
+      "class_id": 7,
+      "confidence": 0.28368639945983887,
+      "box": {
+        "x1": 92,
+        "y1": 607,
+        "x2": 281,
+        "y2": 712
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.27765923738479614,
+      "box": {
+        "x1": 740,
+        "y1": 448,
+        "x2": 792,
+        "y2": 487
+      }
+    }
+  ],
+  "prompt_update": null,
+  "offline_video_frames": 3,
+  "final_health": {
+    "status": "ok",
+    "model": "yolo26m",
+    "quantization": "w8a8",
+    "accelerator": "rk3572",
+    "host": "rk3572",
+    "runtime": "rknn3-toolkit-lite 1.1.0",
+    "inference_count": 28,
+    "runtime_ms": 75.93,
+    "total_ms": 109.95,
+    "preview_enabled": true,
+    "preview_frames": 16,
+    "preview_error": ""
+  }
+}

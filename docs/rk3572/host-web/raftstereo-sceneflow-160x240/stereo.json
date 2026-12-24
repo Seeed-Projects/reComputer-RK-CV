@@ -1,0 +1,45 @@
+{
+  "execution": "ONNX Runtime CPU HTTP regression",
+  "hardware_inference": false,
+  "rknn_inference": false,
+  "browser_automation": false,
+  "family": "raft-stereo",
+  "variant": "raftstereo-sceneflow-160x240",
+  "mode": "stereo",
+  "status": "passed",
+  "arguments": [
+    "--variant",
+    "raftstereo-sceneflow-160x240",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "0"
+  ],
+  "inputs": {
+    "raftstereo-sceneflow-160x240": {
+      "onnx_sha256": "bbebfabf2c35c692b26e04cef4272478517800fbc3b07ff8fd2f7b80aef087c4",
+      "outputs": [
+        "disp"
+      ],
+      "ort": "1.22.1"
+    }
+  },
+  "service_sha256": "4a6529e092dfcdb5cfa90bda13e3e399e08cabc38232d8f8983ab2e83d85c3c2",
+  "engine_sha256": "0fe7bdec3ac38eb3598ba8f67fa99e5fcf912d827004e98194772a38a6862971",
+  "ui_sha256": "f5d7fad9aa37a884de940d7fa5ec73a29034b2f300d718209b98dc050d1d086f",
+  "index_html": true,
+  "health_ok": true,
+  "sample_jpeg_hw": [
+    472,
+    640
+  ],
+  "disparity_png_hw": [
+    160,
+    217
+  ],
+  "paired_upload": true,
+  "valid_fraction": 1.0,
+  "missing_right_status": 422,
+  "invalid_image_status": 400,
+  "special_engine_sha256": "9ffe7717d9aba939a56b04eb61962b86ebaf0e127013ed8a50ad30d996481f83"
+}

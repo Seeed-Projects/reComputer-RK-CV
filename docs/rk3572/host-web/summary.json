@@ -1,0 +1,104 @@
+{
+  "execution": "ONNX Runtime CPU HTTP regression",
+  "hardware_inference": false,
+  "rknn_inference": false,
+  "browser_automation": false,
+  "results": {
+    "mobilenetv2-12": {
+      "preview": "passed",
+      "offline": "passed"
+    },
+    "qaclip-vit-l14": {
+      "preview": "passed",
+      "offline": "passed"
+    },
+    "raftstereo-eth3d-160x240": {
+      "stereo": "passed"
+    },
+    "raftstereo-middlebury-160x240": {
+      "stereo": "passed"
+    },
+    "raftstereo-sceneflow-160x240": {
+      "stereo": "passed"
+    },
+    "raftstereo-realtime-160x240": {
+      "stereo": "passed"
+    },
+    "resnet50-v2-7": {
+      "preview": "passed",
+      "offline": "passed"
+    },
+    "yolo26n": {
+      "preview": "passed",
+      "offline": "passed"
+    },
+    "yolo26s": {
+      "preview": "passed",
+      "offline": "passed"
+    },
+    "yolo26m": {
+      "preview": "passed",
+      "offline": "passed"
+    },
+    "yolo26n-pose": {
+      "preview": "passed",
+      "offline": "passed"
+    },
+    "yolo26s-pose": {
+      "preview": "passed",
+      "offline": "passed"
+    },
+    "yolo26m-pose": {
+      "preview": "passed",
+      "offline": "passed"
+    },
+    "yolo26n-seg": {
+      "preview": "passed",
+      "offline": "passed"
+    },
+    "yolo26s-seg": {
+      "preview": "passed",
+      "offline": "passed"
+    },
+    "yolo26m-seg": {
+      "preview": "passed",
+      "offline": "passed"
+    },
+    "yolov5n": {
+      "preview": "passed",
+      "offline": "passed"
+    },
+    "yolov5s": {
+      "preview": "passed",
+      "offline": "passed"
+    },
+    "yolov5m": {
+      "preview": "passed",
+      "offline": "passed"
+    },
+    "yolov6n": {
+      "preview": "passed",
+      "offline": "passed"
+    },
+    "yolov6s": {
+      "preview": "passed",
+      "offline": "passed"
+    },
+    "yolov6m": {
+      "preview": "passed",
+      "offline": "passed"
+    },
+    "yolov8n": {
+      "preview": "passed",
+      "offline": "passed"
+    },
+    "yolov8s": {
+      "preview": "passed",
+      "offline": "passed"
+    },
+    "yolov8m": {
+      "preview": "passed",
+      "offline": "passed"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "family": "resnet",
+  "variant": "resnet50-v2-7",
+  "started_at_utc": "2026-12-23T06:27:47.545343+00:00",
+  "status": "passed",
+  "platform": "rk3572",
+  "kernel": "6.12.81-vendor-rk35xx",
+  "python": "3.11.14",
+  "mode": "full",
+  "artifact_hashes": {
+    "resnet50-v2-7": {
+      ".rknn": "07301b2e2538432b48f7c723accb01778c6644a5a9d1c18d45639c43bfd7548b",
+      ".weight": "1a1656d2bf59ba075259b81a00abd7f310a92d10cf39939315edb4e8e9c35607"
+    }
+  },
+  "benchmark": {
+    "runtime_fps": 98.05966977975565,
+    "pipeline_fps": 23.880666912803076,
+    "runtime_p95_ms": 10.66164089997983,
+    "warmup": 5,
+    "frames": 30
+  },
+  "api": {
+    "snapshot": true,
+    "concurrent_identical_predictions": 8,
+    "mjpeg": true,
+    "invalid_threshold_status": 422,
+    "invalid_media_status": 400,
+    "offline_video_frames": 3
+  },
+  "finished_at_utc": "2026-12-23T06:27:55.448654+00:00"
+}

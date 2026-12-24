@@ -1,0 +1,41 @@
+{
+  "config": {
+    "target_platform": "rk3572",
+    "core_num": 1,
+    "quantized_dtype": "w8a8",
+    "quantized_algorithm": "normal",
+    "quantized_method": "channel",
+    "input_attrs": {
+      "images": {
+        "dtype": "uint8",
+        "layout": "NHWC"
+      }
+    },
+    "mean_values": [
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "std_values": [
+      [
+        255,
+        255,
+        255
+      ]
+    ]
+  },
+  "do_quantization": true,
+  "outputs": null,
+  "onnx_sha256": "927da9dc878f5c1bc86471806a92e37d0df7fef782cb2164962691d871848b2e",
+  "calibration_list_sha256": "1d676a5f2e7c4c725ca401d6546be7175c83e5b3378b9f563f9f6fe6e40586f9",
+  "name": "yolov8s",
+  "toolkit": "1.1.0",
+  "seconds": 17.185,
+  "hashes": [
+    "18805e1203026e640d14846b586f170bada1c54dc876adc26f726c10e5a26bc8",
+    "00521c6d37a7bd43a6ea70fe372471140aefbc34ee2eaa0bed5978a3c8572d6a"
+  ],
+  "calibration_samples": 20
+}

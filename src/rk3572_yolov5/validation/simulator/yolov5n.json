@@ -1,0 +1,78 @@
+{
+  "variant": "yolov5n",
+  "family": "yolov5",
+  "execution": "macOS arm64 RKNN3 Toolkit 1.1.0 simulator",
+  "hardware_inference": false,
+  "quantization": "w8a8",
+  "target": "rk3572",
+  "source": [
+    "model/sample.jpg"
+  ],
+  "artifacts": {
+    "yolov5n": {
+      "onnx_sha256": "b3237d0f59a5d90ff6ecec3dca220e0ada8abd929f8a158b08b12e1a3bad7232",
+      "packaged_sha256": [
+        "dbe63be4274b7c4282dfa65ff32ca3c6d4a0051cf58bc13435e5231271967d52",
+        "2fe2615a1d24748a705ba07e07b509167a42281f1f3ac6c9f9f07c51291d9cf1"
+      ],
+      "load_rknn_ok": true,
+      "rebuild_sha256": [
+        "dbe63be4274b7c4282dfa65ff32ca3c6d4a0051cf58bc13435e5231271967d52",
+        "2fe2615a1d24748a705ba07e07b509167a42281f1f3ac6c9f9f07c51291d9cf1"
+      ],
+      "weight_identical": true,
+      "rknn_identical": true
+    }
+  },
+  "classes": [
+    0,
+    5
+  ],
+  "predictions": [
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.8293426632881165,
+      "box": {
+        "x1": 111,
+        "y1": 233,
+        "x2": 202,
+        "y2": 526
+      }
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.8156402707099915,
+      "box": {
+        "x1": 209,
+        "y1": 240,
+        "x2": 287,
+        "y2": 511
+      }
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.6191465258598328,
+      "box": {
+        "x1": 483,
+        "y1": 223,
+        "x2": 565,
+        "y2": 513
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.5210304260253906,
+      "box": {
+        "x1": 110,
+        "y1": 142,
+        "x2": 566,
+        "y2": 456
+      }
+    }
+  ],
+  "status": "passed"
+}

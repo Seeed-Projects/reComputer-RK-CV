@@ -1,0 +1,45 @@
+{
+  "mode": "native web RTSP loopback",
+  "first_health": {
+    "status": "ok",
+    "model": "resnet50-v2-7",
+    "quantization": "w8a8",
+    "accelerator": "rk3572",
+    "host": "rk3572",
+    "runtime": "rknn3-toolkit-lite 1.1.0",
+    "inference_count": 4,
+    "runtime_ms": 13.84,
+    "total_ms": 15.79,
+    "preview_enabled": true,
+    "preview_frames": 4,
+    "preview_error": ""
+  },
+  "final_health": {
+    "status": "ok",
+    "model": "resnet50-v2-7",
+    "quantization": "w8a8",
+    "accelerator": "rk3572",
+    "host": "rk3572",
+    "runtime": "rknn3-toolkit-lite 1.1.0",
+    "inference_count": 16,
+    "runtime_ms": 12.29,
+    "total_ms": 14.19,
+    "preview_enabled": true,
+    "preview_frames": 16,
+    "preview_error": ""
+  },
+  "snapshot_sha256": "c9658968c894e8f8c99ea2d5a0f418e2dd606a0cfcd2cc6caa7f6f5409684e94",
+  "snapshot_changed": true,
+  "rtsp": "rtsp://127.0.0.1:43627/traffic",
+  "transport": "TCP interleaved",
+  "methods": [
+    "OPTIONS",
+    "DESCRIBE",
+    "SETUP",
+    "PLAY"
+  ],
+  "frames_sent": 67,
+  "source_sha256": "4b4f60ba4dcafcba893d8d5980941462bac8562cdb60a3075ad9c45fe9a2bb68",
+  "variant": "resnet50-v2-7",
+  "status": "passed"
+}

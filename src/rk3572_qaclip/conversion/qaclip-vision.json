@@ -1,0 +1,40 @@
+{
+  "stage": "qaclip-vision",
+  "config": {
+    "target_platform": "rk3572",
+    "core_num": 1,
+    "quantized_dtype": "w8a8",
+    "quantized_algorithm": "normal",
+    "quantized_method": "channel",
+    "input_attrs": {
+      "pixel": {
+        "dtype": "uint8",
+        "layout": "NHWC"
+      }
+    },
+    "mean_values": [
+      [
+        122.7709383,
+        116.7460125,
+        104.09373615000001
+      ]
+    ],
+    "std_values": [
+      [
+        68.5005327,
+        66.6321579,
+        70.32316304999999
+      ]
+    ]
+  },
+  "do_quantization": true,
+  "onnx_sha256": "a93fe02b4edea824a06c92d12a83b07d14ec4dc2d31b949c07e779a99ed61ea0",
+  "name": "qaclip-vision",
+  "toolkit": "1.1.0",
+  "seconds": 53.083,
+  "hashes": [
+    "161ad1bcec29a91388db8e5c78c171829fa36753368aee710583c2c621f5e4db",
+    "6c5874032a79243e6b3c16d892ced33123865a6ca268c9fce2b0bc13fd5a0d14"
+  ],
+  "calibration_samples": 20
+}

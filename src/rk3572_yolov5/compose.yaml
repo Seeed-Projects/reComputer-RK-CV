@@ -1,0 +1,10 @@
+services:
+  app:
+    image: rk3572-yolov5:local
+    build:
+      context: .
+      dockerfile: ../../docker/rk3572/yolov5.dockerfile
+    privileged: true
+    network_mode: host
+    environment:
+      MODEL_VARIANT: ${MODEL_VARIANT:-yolov5n}

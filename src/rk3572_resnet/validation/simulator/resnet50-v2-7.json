@@ -1,0 +1,67 @@
+{
+  "variant": "resnet50-v2-7",
+  "family": "resnet",
+  "execution": "macOS arm64 RKNN3 Toolkit 1.1.0 simulator",
+  "hardware_inference": false,
+  "quantization": "w8a8",
+  "target": "rk3572",
+  "source": [
+    "model/sample.jpg"
+  ],
+  "artifacts": {
+    "resnet50-v2-7": {
+      "onnx_sha256": "868b9232278efd4da8f10b9a99070eeaa983cd32ffbb2883b111219114242bb1",
+      "packaged_sha256": [
+        "07301b2e2538432b48f7c723accb01778c6644a5a9d1c18d45639c43bfd7548b",
+        "1a1656d2bf59ba075259b81a00abd7f310a92d10cf39939315edb4e8e9c35607"
+      ],
+      "load_rknn_ok": true,
+      "rebuild_sha256": [
+        "07301b2e2538432b48f7c723accb01778c6644a5a9d1c18d45639c43bfd7548b",
+        "1a1656d2bf59ba075259b81a00abd7f310a92d10cf39939315edb4e8e9c35607"
+      ],
+      "weight_identical": true,
+      "rknn_identical": true
+    }
+  },
+  "classes": [
+    152,
+    154,
+    155,
+    254,
+    262
+  ],
+  "predictions": [
+    {
+      "class": "n02086240 Shih-Tzu",
+      "class_id": 155,
+      "confidence": 0.8403458595275879,
+      "rank": 1
+    },
+    {
+      "class": "n02086079 Pekinese, Pekingese, Peke",
+      "class_id": 154,
+      "confidence": 0.1381342113018036,
+      "rank": 2
+    },
+    {
+      "class": "n02112706 Brabancon griffon",
+      "class_id": 262,
+      "confidence": 0.011536817997694016,
+      "rank": 3
+    },
+    {
+      "class": "n02085782 Japanese spaniel",
+      "class_id": 152,
+      "confidence": 0.002660471946001053,
+      "rank": 4
+    },
+    {
+      "class": "n02110958 pug, pug-dog",
+      "class_id": 254,
+      "confidence": 0.002122946549206972,
+      "rank": 5
+    }
+  ],
+  "status": "passed"
+}

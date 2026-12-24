@@ -1,0 +1,112 @@
+{
+  "variant": "yolov6n",
+  "family": "yolov6",
+  "execution": "macOS arm64 RKNN3 Toolkit 1.1.0 simulator",
+  "hardware_inference": false,
+  "quantization": "w8a8",
+  "target": "rk3572",
+  "source": [
+    "model/sample.jpg"
+  ],
+  "artifacts": {
+    "yolov6n": {
+      "onnx_sha256": "fe2eed9e6f3e0f66acfd5a9a3eaf257664208e91df093ec6437eb2a94cd7fd95",
+      "packaged_sha256": [
+        "9372428f814642a9b04cb801b9412ef29d890068e422ccc8e4c1e49dd69ce4b4",
+        "62f5f785a5118396b0cbf7feb0adfa7e717769dc672f92f38e7c4bb01b6eca3e"
+      ],
+      "load_rknn_ok": true,
+      "rebuild_sha256": [
+        "9372428f814642a9b04cb801b9412ef29d890068e422ccc8e4c1e49dd69ce4b4",
+        "62f5f785a5118396b0cbf7feb0adfa7e717769dc672f92f38e7c4bb01b6eca3e"
+      ],
+      "weight_identical": true,
+      "rknn_identical": true
+    }
+  },
+  "classes": [
+    0,
+    5,
+    11
+  ],
+  "predictions": [
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.9472393989562988,
+      "box": {
+        "x1": 99,
+        "y1": 138,
+        "x2": 553,
+        "y2": 438
+      }
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.9356877207756042,
+      "box": {
+        "x1": 109,
+        "y1": 237,
+        "x2": 223,
+        "y2": 535
+      }
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.9356877207756042,
+      "box": {
+        "x1": 213,
+        "y1": 240,
+        "x2": 285,
+        "y2": 511
+      }
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.9125843048095703,
+      "box": {
+        "x1": 478,
+        "y1": 231,
+        "x2": 560,
+        "y2": 522
+      }
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.458466500043869,
+      "box": {
+        "x1": 79,
+        "y1": 326,
+        "x2": 118,
+        "y2": 513
+      }
+    },
+    {
+      "class": "stop sign",
+      "class_id": 11,
+      "confidence": 0.3641098439693451,
+      "box": {
+        "x1": 80,
+        "y1": 150,
+        "x2": 99,
+        "y2": 192
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.29601773619651794,
+      "box": {
+        "x1": 81,
+        "y1": 191,
+        "x2": 104,
+        "y2": 338
+      }
+    }
+  ],
+  "status": "passed"
+}

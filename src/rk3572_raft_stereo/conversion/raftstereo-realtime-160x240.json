@@ -1,0 +1,55 @@
+{
+  "config": {
+    "target_platform": "rk3572",
+    "core_num": 1,
+    "quantized_dtype": "w8a8",
+    "quantized_algorithm": "normal",
+    "quantized_method": "channel",
+    "input_attrs": {
+      "image_left": {
+        "dtype": "uint8",
+        "layout": "NHWC"
+      },
+      "image_right": {
+        "dtype": "uint8",
+        "layout": "NHWC"
+      }
+    },
+    "mean_values": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "std_values": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ]
+  },
+  "do_quantization": true,
+  "outputs": null,
+  "onnx_sha256": "eab432fa99ed0d989f01d440ccc90aad19ad6f9901dc9b7dc5deafa95b06e428",
+  "calibration_list_sha256": "c95a013e250fb8cfafbb984bb52e343236799d806b4748184e44dc817d00e2b9",
+  "name": "raftstereo-realtime-160x240",
+  "toolkit": "1.1.0",
+  "seconds": 28.713,
+  "hashes": [
+    "613deee6a2e504788f5ba5dc173cee83d9c465517c3ca7002fa19b21728658f0",
+    "47a20b8518fb53827967c8682353de1e2fca598b5b7c7b22ed53251327016c5c"
+  ],
+  "calibration_samples": 20
+}

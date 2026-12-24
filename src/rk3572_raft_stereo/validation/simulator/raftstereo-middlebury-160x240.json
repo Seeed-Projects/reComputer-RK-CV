@@ -1,0 +1,38 @@
+{
+  "variant": "raftstereo-middlebury-160x240",
+  "family": "raft-stereo",
+  "execution": "macOS arm64 RKNN3 Toolkit 1.1.0 simulator",
+  "hardware_inference": false,
+  "quantization": "w8a8",
+  "target": "rk3572",
+  "source": [
+    "xt_left.jpg",
+    "xt_right.jpg"
+  ],
+  "artifacts": {
+    "raftstereo-middlebury-160x240": {
+      "onnx_sha256": "ac9f418c5bf5860980d7df17e3de39fb8ff4095bd47349750c9a4955de0612b7",
+      "packaged_sha256": [
+        "3acc69b6acb168820b9493ee90df32e9e94635ecacd3295f1a426c13fdad4cff",
+        "a7bafad4d3a14ad1255af591ad48d717a72e5165553d52f04b47ccce18ec8fe4"
+      ],
+      "load_rknn_ok": true,
+      "rebuild_sha256": [
+        "3acc69b6acb168820b9493ee90df32e9e94635ecacd3295f1a426c13fdad4cff",
+        "a7bafad4d3a14ad1255af591ad48d717a72e5165553d52f04b47ccce18ec8fe4"
+      ],
+      "weight_identical": true,
+      "rknn_identical": true
+    }
+  },
+  "classes": [],
+  "predictions": [
+    {
+      "kind": "disparity",
+      "minimum": -143.92849731445312,
+      "maximum": 0.0,
+      "valid_fraction": 1.0
+    }
+  ],
+  "status": "passed"
+}

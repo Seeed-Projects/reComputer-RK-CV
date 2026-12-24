@@ -1,0 +1,53 @@
+{
+  "execution": "macOS ONNX Runtime CPU HTTP regression",
+  "hardware_inference": false,
+  "rknn_inference": false,
+  "browser_automation": false,
+  "numpy": "2.2.6",
+  "frames": [
+    "model/sample.jpg",
+    "video/test.mp4 frames 0..4"
+  ],
+  "reference": "float64 einsum vs float32 matrix product, before clipping and mask threshold",
+  "variants": {
+    "yolo26n-seg": {
+      "onnx_sha256": "5081c01107a19ca3c4801edb90013d4e01cf1a498b76fd4fc5caf608de751604",
+      "masks": 84,
+      "warnings": [
+        "divide by zero encountered in matmul",
+        "invalid value encountered in matmul",
+        "overflow encountered in matmul"
+      ],
+      "all_finite": true,
+      "max_abs_error": 7.240877941683266e-06,
+      "sign_changes": 0,
+      "pixels": 2150400
+    },
+    "yolo26s-seg": {
+      "onnx_sha256": "bcc31077c76f1bba44704da80c711ff8a32f846d261b3f8593637346ae36cfe6",
+      "masks": 112,
+      "warnings": [
+        "divide by zero encountered in matmul",
+        "invalid value encountered in matmul",
+        "overflow encountered in matmul"
+      ],
+      "all_finite": true,
+      "max_abs_error": 7.896889236747029e-06,
+      "sign_changes": 0,
+      "pixels": 2867200
+    },
+    "yolo26m-seg": {
+      "onnx_sha256": "12afd2cd99a0bb8a1777394d4216311a5b94239e943bc70062f2ef919c111225",
+      "masks": 135,
+      "warnings": [
+        "divide by zero encountered in matmul",
+        "invalid value encountered in matmul",
+        "overflow encountered in matmul"
+      ],
+      "all_finite": true,
+      "max_abs_error": 1.1935153551689837e-05,
+      "sign_changes": 0,
+      "pixels": 3456000
+    }
+  }
+}

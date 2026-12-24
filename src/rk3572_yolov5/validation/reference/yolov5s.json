@@ -1,0 +1,92 @@
+{
+  "execution": "ONNX Runtime CPU sample comparison",
+  "hardware_inference": false,
+  "variant": "yolov5s",
+  "source": [
+    "model/sample.jpg"
+  ],
+  "inputs": {
+    "yolov5s": {
+      "onnx_sha256": "edae4dbd95819e576019161b76a881f064f56e8d4ae2029cc133769f108af008",
+      "outputs": [
+        "output0",
+        "343",
+        "345"
+      ],
+      "ort": "1.22.1"
+    }
+  },
+  "image_sha256": "10589f77b5d062598adbaf3156c3d0056dd22241d07a6ef1ebab20c1d7eff275",
+  "predictions": [
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.8244947195053101,
+      "box": {
+        "x1": 210,
+        "y1": 241,
+        "x2": 285,
+        "y2": 519
+      }
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.809036910533905,
+      "box": {
+        "x1": 473,
+        "y1": 229,
+        "x2": 560,
+        "y2": 522
+      }
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.7902122139930725,
+      "box": {
+        "x1": 108,
+        "y1": 231,
+        "x2": 231,
+        "y2": 542
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.7734273672103882,
+      "box": {
+        "x1": 91,
+        "y1": 131,
+        "x2": 551,
+        "y2": 464
+      }
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.4579840898513794,
+      "box": {
+        "x1": 78,
+        "y1": 334,
+        "x2": 121,
+        "y2": 515
+      }
+    }
+  ],
+  "simulator_record_sha256": "37972a9985ac3d2eb1a107f83caa7d0af15cf8e113ca6198be19a93f1e234a6d",
+  "comparison": {
+    "onnx_boxes": 5,
+    "simulator_boxes": 5,
+    "matched": 5,
+    "iou": [
+      0.974,
+      0.9733,
+      0.9664,
+      0.9614,
+      0.7342
+    ],
+    "onnx_only": [],
+    "simulator_only": []
+  }
+}

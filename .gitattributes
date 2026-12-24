@@ -87,3 +87,20 @@ runtime/rv182x-rk3588/rknn3-toolkit-lite-packages/*.whl -filter -diff -merge -te
 runtime/rv182x-rk3588/host/bin/* -filter -diff -merge -text
 runtime/rv182x-rk3588/host/firmware/*.img -filter -diff -merge -text
 runtime/rv182x-rk3588/drivers/*/*.ko -filter -diff -merge -text
+
+# RK3572 native RKNN3 CV assets
+runtime/rk3572/lib/*.so -filter -diff -merge -text
+runtime/rk3572/rknn3-toolkit-lite-packages/*.whl -filter -diff -merge -text
+src/rk3572_*/model/*.rknn -filter -diff -merge -text
+src/rk3572_*/model/*.weight -filter -diff -merge -text
+src/rk3572_*/model/*.weight.part-* -filter -diff -merge -text
+src/rk3572_*/model/*.npy -filter -diff -merge -text
+src/rk3572_*/model/*.jpg -filter -diff -merge -text
+src/rk3572_*/video/*.mp4 -filter -diff -merge -text
+src/rk3572_*/validation/*.jpg -filter -diff -merge -text
+src/rk3572_*/conversion/calibration/*.jpg -filter -diff -merge -text
+src/rk3572_*/conversion/calibration/*.png -filter -diff -merge -text
+src/rk3572_raft_stereo/conversion/raft-performance.patch whitespace=-blank-at-eol,-blank-at-eof
+# Keep the generated CSV and upstream SDK license byte-for-byte.
+docs/rk3572/RK3572_FPS.csv -text whitespace=cr-at-eol
+runtime/rk3572/LICENSE.rknn3-runtime -text whitespace=-blank-at-eol,cr-at-eol

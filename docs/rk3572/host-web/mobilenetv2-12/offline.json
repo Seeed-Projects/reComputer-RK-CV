@@ -1,0 +1,60 @@
+{
+  "execution": "macOS ONNX Runtime CPU HTTP regression",
+  "hardware_inference": false,
+  "rknn_inference": false,
+  "browser_automation": false,
+  "family": "mobilenetv2",
+  "variant": "mobilenetv2-12",
+  "mode": "offline",
+  "status": "passed",
+  "arguments": [
+    "--variant",
+    "mobilenetv2-12",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "0",
+    "--camera_id",
+    "-1"
+  ],
+  "inputs": {
+    "mobilenetv2-12": {
+      "onnx_sha256": "10c7eccc10d48a50265ed7904e00673690d56d1653a8e1e90a4b2b69e5add47a",
+      "outputs": [
+        "output"
+      ],
+      "ort": "1.22.1"
+    }
+  },
+  "service_sha256": "85f31f73a2b5d637527b177e184e945ff46bc67f49e63429058d5e0ad8f60b63",
+  "engine_sha256": "0fe7bdec3ac38eb3598ba8f67fa99e5fcf912d827004e98194772a38a6862971",
+  "ui_sha256": "1be790131d158eb1fdf878f8b454a1058bab0a4f2d201914be74a71a90dac89f",
+  "index_html": true,
+  "health_ok": true,
+  "preview_enabled": false,
+  "disabled_feed_status": 409,
+  "disabled_snapshot_status": 503,
+  "missing_frame_status": 503,
+  "invalid_threshold_status": 422,
+  "invalid_image_status": 400,
+  "sample_class_ids": [
+    442,
+    469,
+    494,
+    653,
+    747
+  ],
+  "traffic_source": "video/test.mp4",
+  "video_frame_prediction": true,
+  "upload": true,
+  "listed": true,
+  "progress": 100,
+  "download": true,
+  "uploaded_frames": 5,
+  "decoded_frames": 5,
+  "output_hw": [
+    360,
+    640
+  ],
+  "downloaded_sha256": "7a66a7efc13202257957c376ab8beb3309b5a4c202bd93c1ea6c62c564687abb"
+}

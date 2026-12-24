@@ -1,0 +1,93 @@
+{
+  "health": {
+    "status": "ok",
+    "model": "qaclip-vit-l14",
+    "quantization": "w8a8",
+    "accelerator": "rk3572",
+    "host": "rk3572",
+    "runtime": "rknn3-toolkit-lite 1.1.0",
+    "inference_count": 5,
+    "runtime_ms": 185.63,
+    "total_ms": 188.4,
+    "preview_enabled": true,
+    "preview_frames": 5,
+    "preview_error": ""
+  },
+  "snapshot": true,
+  "concurrent_identical_predictions": 8,
+  "invalid_threshold_status": 422,
+  "invalid_media_status": 400,
+  "mjpeg": true,
+  "predictions": [
+    {
+      "class": "一辆摩托车",
+      "class_id": 3,
+      "confidence": 0.48966237902641296,
+      "cosine_similarity": 0.2432677447795868
+    },
+    {
+      "class": "一辆自行车",
+      "class_id": 4,
+      "confidence": 0.2861977815628052,
+      "cosine_similarity": 0.237897127866745
+    },
+    {
+      "class": "一栋房子",
+      "class_id": 7,
+      "confidence": 0.19527119398117065,
+      "cosine_similarity": 0.2340739667415619
+    },
+    {
+      "class": "一辆卡车",
+      "class_id": 1,
+      "confidence": 0.015757683664560318,
+      "cosine_similarity": 0.20890198647975922
+    },
+    {
+      "class": "一条公路",
+      "class_id": 6,
+      "confidence": 0.006506172474473715,
+      "cosine_similarity": 0.20005574822425842
+    },
+    {
+      "class": "一辆汽车",
+      "class_id": 0,
+      "confidence": 0.0042138854041695595,
+      "cosine_similarity": 0.19571185111999512
+    },
+    {
+      "class": "一个行人",
+      "class_id": 5,
+      "confidence": 0.0016990179428830743,
+      "cosine_similarity": 0.18662799894809723
+    },
+    {
+      "class": "一辆公交车",
+      "class_id": 2,
+      "confidence": 0.0006918109720572829,
+      "cosine_similarity": 0.1776425987482071
+    }
+  ],
+  "prompt_update": {
+    "prompts": [
+      "一辆汽车",
+      "一条公路"
+    ],
+    "text_setup_ms": 823.1498830000419
+  },
+  "offline_video_frames": 3,
+  "final_health": {
+    "status": "ok",
+    "model": "qaclip-vit-l14",
+    "quantization": "w8a8",
+    "accelerator": "rk3572",
+    "host": "rk3572",
+    "runtime": "rknn3-toolkit-lite 1.1.0",
+    "inference_count": 24,
+    "runtime_ms": 186.25,
+    "total_ms": 189.57,
+    "preview_enabled": true,
+    "preview_frames": 12,
+    "preview_error": ""
+  }
+}

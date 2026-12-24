@@ -1,0 +1,67 @@
+{
+  "variant": "mobilenetv2-12",
+  "family": "mobilenetv2",
+  "execution": "macOS arm64 RKNN3 Toolkit 1.1.0 simulator",
+  "hardware_inference": false,
+  "quantization": "w8a8",
+  "target": "rk3572",
+  "source": [
+    "model/sample.jpg"
+  ],
+  "artifacts": {
+    "mobilenetv2-12": {
+      "onnx_sha256": "10c7eccc10d48a50265ed7904e00673690d56d1653a8e1e90a4b2b69e5add47a",
+      "packaged_sha256": [
+        "018ff703d12ee05fffc45d4c78fa4f40c78499f4d391450c6c9f56424230964a",
+        "196535733ed9088ac5a3a32fe45c1965063512c885d0ae765e2210e8fe1f6e84"
+      ],
+      "load_rknn_ok": true,
+      "rebuild_sha256": [
+        "018ff703d12ee05fffc45d4c78fa4f40c78499f4d391450c6c9f56424230964a",
+        "196535733ed9088ac5a3a32fe45c1965063512c885d0ae765e2210e8fe1f6e84"
+      ],
+      "weight_identical": true,
+      "rknn_identical": true
+    }
+  },
+  "classes": [
+    442,
+    469,
+    494,
+    653,
+    747
+  ],
+  "predictions": [
+    {
+      "class": "n03017168 chime, bell, gong",
+      "class_id": 494,
+      "confidence": 0.9843226075172424,
+      "rank": 1
+    },
+    {
+      "class": "n02939185 caldron, cauldron",
+      "class_id": 469,
+      "confidence": 0.007271747104823589,
+      "rank": 2
+    },
+    {
+      "class": "n02825657 bell cote, bell cot",
+      "class_id": 442,
+      "confidence": 0.0014802728546783328,
+      "rank": 3
+    },
+    {
+      "class": "n03764736 milk can",
+      "class_id": 653,
+      "confidence": 0.0012963840272277594,
+      "rank": 4
+    },
+    {
+      "class": "n04023962 punching bag, punch bag, punching ball, punchball",
+      "class_id": 747,
+      "confidence": 0.000667872722260654,
+      "rank": 5
+    }
+  ],
+  "status": "passed"
+}

@@ -1,0 +1,95 @@
+{
+  "execution": "ONNX Runtime CPU sample comparison",
+  "hardware_inference": false,
+  "variant": "yolo26m",
+  "source": [
+    "model/sample.jpg"
+  ],
+  "inputs": {
+    "yolo26m": {
+      "onnx_sha256": "22c2dca2400b781112437424b6788cde41b346045fbe8688a62c0705920335a7",
+      "outputs": [
+        "/model.23/one2one_cv2.0/one2one_cv2.0.2/Conv_output_0",
+        "/model.23/one2one_cv3.0/one2one_cv3.0.2/Conv_output_0",
+        "/model.23/one2one_cv2.1/one2one_cv2.1.2/Conv_output_0",
+        "/model.23/one2one_cv3.1/one2one_cv3.1.2/Conv_output_0",
+        "/model.23/one2one_cv2.2/one2one_cv2.2.2/Conv_output_0",
+        "/model.23/one2one_cv3.2/one2one_cv3.2.2/Conv_output_0"
+      ],
+      "ort": "1.22.1"
+    }
+  },
+  "image_sha256": "bea78ef9bee4c0018693a0bb46504a7c196e778fd6b6811c9da0141bd9e0b439",
+  "predictions": [
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.9626466631889343,
+      "box": {
+        "x1": 110,
+        "y1": 236,
+        "x2": 225,
+        "y2": 535
+      }
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.9518046975135803,
+      "box": {
+        "x1": 476,
+        "y1": 235,
+        "x2": 560,
+        "y2": 522
+      }
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.9467265605926514,
+      "box": {
+        "x1": 212,
+        "y1": 241,
+        "x2": 283,
+        "y2": 509
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.8400779962539673,
+      "box": {
+        "x1": 91,
+        "y1": 136,
+        "x2": 555,
+        "y2": 436
+      }
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.8328152298927307,
+      "box": {
+        "x1": 79,
+        "y1": 326,
+        "x2": 126,
+        "y2": 516
+      }
+    }
+  ],
+  "simulator_record_sha256": "831ed20f9a64daab647c5f730ceb6e61fe6f1df37616f9886a59b4fdb2a73100",
+  "comparison": {
+    "onnx_boxes": 5,
+    "simulator_boxes": 5,
+    "matched": 5,
+    "iou": [
+      0.9773,
+      0.9747,
+      0.9726,
+      0.969,
+      0.9633
+    ],
+    "onnx_only": [],
+    "simulator_only": []
+  }
+}

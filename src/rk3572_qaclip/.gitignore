@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+workspace/
+model/*.onnx
+model/*.pt
+conversion/calibration.txt
+conversion/exports/
+conversion/intermediates/
+source/
+/model/qaclip-vision.weight

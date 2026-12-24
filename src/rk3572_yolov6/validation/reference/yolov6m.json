@@ -1,0 +1,110 @@
+{
+  "execution": "ONNX Runtime CPU sample comparison",
+  "hardware_inference": false,
+  "variant": "yolov6m",
+  "source": [
+    "model/sample.jpg"
+  ],
+  "inputs": {
+    "yolov6m": {
+      "onnx_sha256": "e0fa7e3f0508802a110f14f477ca23666df4ed3182bc63ef1abab8271f635408",
+      "outputs": [
+        "outputs",
+        "502",
+        "508",
+        "515",
+        "520",
+        "526",
+        "533",
+        "538",
+        "544"
+      ],
+      "ort": "1.22.1"
+    }
+  },
+  "image_sha256": "932fffcc27ca8543f2befd702a55b0bfe255507647864637421ee33cbccf5d28",
+  "predictions": [
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.9349185228347778,
+      "box": {
+        "x1": 87,
+        "y1": 136,
+        "x2": 554,
+        "y2": 436
+      }
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.9164674878120422,
+      "box": {
+        "x1": 108,
+        "y1": 236,
+        "x2": 226,
+        "y2": 535
+      }
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.9138298034667969,
+      "box": {
+        "x1": 475,
+        "y1": 233,
+        "x2": 559,
+        "y2": 522
+      }
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.8970834612846375,
+      "box": {
+        "x1": 211,
+        "y1": 241,
+        "x2": 284,
+        "y2": 511
+      }
+    },
+    {
+      "class": "person",
+      "class_id": 0,
+      "confidence": 0.520595908164978,
+      "box": {
+        "x1": 79,
+        "y1": 325,
+        "x2": 127,
+        "y2": 516
+      }
+    },
+    {
+      "class": "tie",
+      "class_id": 27,
+      "confidence": 0.28498899936676025,
+      "box": {
+        "x1": 160,
+        "y1": 280,
+        "x2": 168,
+        "y2": 300
+      }
+    }
+  ],
+  "simulator_record_sha256": "be020ed37c4324baf3275bb46a9734d4fa48a599ccaccd10dd7722ba00ad720f",
+  "comparison": {
+    "onnx_boxes": 6,
+    "simulator_boxes": 6,
+    "matched": 6,
+    "iou": [
+      1.0,
+      1.0,
+      1.0,
+      0.9967,
+      0.9965,
+      0.974
+    ],
+    "onnx_only": [],
+    "simulator_only": []
+  }
+}

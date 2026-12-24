@@ -1,0 +1,215 @@
+{
+  "health": {
+    "status": "ok",
+    "model": "yolov8m",
+    "quantization": "w8a8",
+    "accelerator": "rk3572",
+    "host": "rk3572",
+    "runtime": "rknn3-toolkit-lite 1.1.0",
+    "inference_count": 7,
+    "runtime_ms": 69.49,
+    "total_ms": 105.6,
+    "preview_enabled": true,
+    "preview_frames": 7,
+    "preview_error": ""
+  },
+  "snapshot": true,
+  "concurrent_identical_predictions": 8,
+  "invalid_threshold_status": 422,
+  "invalid_media_status": 400,
+  "mjpeg": true,
+  "predictions": [
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.8041902780532837,
+      "box": {
+        "x1": 93,
+        "y1": 608,
+        "x2": 282,
+        "y2": 714
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.7895216941833496,
+      "box": {
+        "x1": 236,
+        "y1": 504,
+        "x2": 322,
+        "y2": 565
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.7861332297325134,
+      "box": {
+        "x1": 330,
+        "y1": 508,
+        "x2": 411,
+        "y2": 571
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.7304114103317261,
+      "box": {
+        "x1": 906,
+        "y1": 633,
+        "x2": 1058,
+        "y2": 717
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.7183631062507629,
+      "box": {
+        "x1": 585,
+        "y1": 592,
+        "x2": 682,
+        "y2": 690
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.7183631062507629,
+      "box": {
+        "x1": 430,
+        "y1": 530,
+        "x2": 518,
+        "y2": 602
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.6980320811271667,
+      "box": {
+        "x1": 499,
+        "y1": 454,
+        "x2": 555,
+        "y2": 498
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.6370390057563782,
+      "box": {
+        "x1": 435,
+        "y1": 449,
+        "x2": 486,
+        "y2": 488
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.6031539440155029,
+      "box": {
+        "x1": 699,
+        "y1": 492,
+        "x2": 762,
+        "y2": 548
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.5692688822746277,
+      "box": {
+        "x1": 614,
+        "y1": 451,
+        "x2": 666,
+        "y2": 499
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.5459640622138977,
+      "box": {
+        "x1": 12,
+        "y1": 587,
+        "x2": 188,
+        "y2": 709
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.45742934942245483,
+      "box": {
+        "x1": 535,
+        "y1": 393,
+        "x2": 578,
+        "y2": 446
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.42695164680480957,
+      "box": {
+        "x1": 801,
+        "y1": 504,
+        "x2": 879,
+        "y2": 564
+      }
+    },
+    {
+      "class": "bus",
+      "class_id": 5,
+      "confidence": 0.3541388511657715,
+      "box": {
+        "x1": 739,
+        "y1": 445,
+        "x2": 794,
+        "y2": 488
+      }
+    },
+    {
+      "class": "car",
+      "class_id": 2,
+      "confidence": 0.3185195028781891,
+      "box": {
+        "x1": 740,
+        "y1": 629,
+        "x2": 859,
+        "y2": 717
+      }
+    },
+    {
+      "class": "truck",
+      "class_id": 7,
+      "confidence": 0.25084835290908813,
+      "box": {
+        "x1": 737,
+        "y1": 607,
+        "x2": 860,
+        "y2": 717
+      }
+    }
+  ],
+  "prompt_update": null,
+  "offline_video_frames": 3,
+  "final_health": {
+    "status": "ok",
+    "model": "yolov8m",
+    "quantization": "w8a8",
+    "accelerator": "rk3572",
+    "host": "rk3572",
+    "runtime": "rknn3-toolkit-lite 1.1.0",
+    "inference_count": 27,
+    "runtime_ms": 77.03,
+    "total_ms": 115.14,
+    "preview_enabled": true,
+    "preview_frames": 15,
+    "preview_error": ""
+  }
+}

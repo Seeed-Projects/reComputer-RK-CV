@@ -1,0 +1,45 @@
+{
+  "mode": "native web RTSP loopback",
+  "first_health": {
+    "status": "ok",
+    "model": "yolov6s",
+    "quantization": "w8a8",
+    "accelerator": "rk3572",
+    "host": "rk3572",
+    "runtime": "rknn3-toolkit-lite 1.1.0",
+    "inference_count": 2,
+    "runtime_ms": 42.61,
+    "total_ms": 63.33,
+    "preview_enabled": true,
+    "preview_frames": 2,
+    "preview_error": ""
+  },
+  "final_health": {
+    "status": "ok",
+    "model": "yolov6s",
+    "quantization": "w8a8",
+    "accelerator": "rk3572",
+    "host": "rk3572",
+    "runtime": "rknn3-toolkit-lite 1.1.0",
+    "inference_count": 14,
+    "runtime_ms": 37.92,
+    "total_ms": 57.55,
+    "preview_enabled": true,
+    "preview_frames": 14,
+    "preview_error": ""
+  },
+  "snapshot_sha256": "0534ed19f53e64ba1e97fe2588dae1f3d10f7dc89d222ba0fa1d8301a612417c",
+  "snapshot_changed": true,
+  "rtsp": "rtsp://127.0.0.1:47123/traffic",
+  "transport": "TCP interleaved",
+  "methods": [
+    "OPTIONS",
+    "DESCRIBE",
+    "SETUP",
+    "PLAY"
+  ],
+  "frames_sent": 84,
+  "source_sha256": "4b4f60ba4dcafcba893d8d5980941462bac8562cdb60a3075ad9c45fe9a2bb68",
+  "variant": "yolov6s",
+  "status": "passed"
+}

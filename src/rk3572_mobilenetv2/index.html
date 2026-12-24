@@ -1,0 +1,276 @@
+
+    <html>
+      <head>
+        <title>reComputer RK-CV · MobileNetV2 · RK3572</title>
+        <style>
+          body { background-color: #1a1a1a; color: white; text-align: center; font-family: sans-serif; margin: 0; padding: 20px; }
+          .container { max-width: 1200px; margin: 0 auto; }
+          .video-box { margin: 20px auto; display: inline-block; border: 5px solid #333; border-radius: 10px; overflow: hidden; background: #000; width: 100%; max-width: 800px; }
+          .controls { background: #2a2a2a; padding: 20px; border-radius: 10px; display: inline-block; text-align: left; min-width: min(400px, 80vw); vertical-align: top; margin: 10px; }
+          .control-group { margin-bottom: 15px; }
+          .control-group label { display: block; margin-bottom: 5px; font-weight: bold; }
+          .slider-container { display: flex; align-items: center; gap: 15px; }
+          input[type=range] { flex-grow: 1; cursor: pointer; }
+          .value-display { min-width: 50px; font-family: monospace; background: #444; padding: 2px 8px; border-radius: 4px; text-align: center; }
+          h1 { color: #00e676; }
+          .tab-container { margin-top: 30px; }
+          .tabs { display: flex; justify-content: center; margin-bottom: 20px; border-bottom: 2px solid #333; }
+          .tab { padding: 10px 30px; cursor: pointer; border-bottom: 3px solid transparent; transition: 0.3s; font-weight: bold; }
+          .tab.active { border-bottom-color: #00e676; color: #00e676; }
+          .tab-content { display: none; }
+          .tab-content.active { display: block; }
+          .video-analysis { text-align: left; background: #2a2a2a; padding: 20px; border-radius: 10px; margin: 10px; }
+          .btn { background: #00e676; color: #000; border: none; padding: 8px 16px; border-radius: 4px; cursor: pointer; font-weight: bold; margin: 5px; }
+          .btn:hover { background: #00c853; }
+          .btn:disabled { background: #555; cursor: not-allowed; }
+          .progress-container { width: 100%; background: #444; border-radius: 10px; margin: 15px 0; height: 20px; position: relative; overflow: hidden; }
+          .progress-bar { height: 100%; background: #00e676; width: 0%; transition: 0.3s; }
+          .progress-text { position: absolute; width: 100%; text-align: center; top: 0; left: 0; line-height: 20px; font-size: 12px; font-weight: bold; color: #fff; text-shadow: 1px 1px 2px #000; }
+          table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+          th, td { text-align: left; padding: 10px; border-bottom: 1px solid #444; }
+          th { color: #888; }
+        </style>
+      </head>
+      <body>
+        <div class="container">
+          <h1>MobileNetV2 · RK3572</h1>
+
+          <p id="variantStatus">Loading model status…</p>
+          <div class="tabs">
+            <div id="realtimeTab" class="tab active" onclick="showTab('realtime')">Real-time Classification</div>
+            <div id="analysisTab" class="tab" onclick="showTab('analysis')">Local Video Analysis</div>
+          </div>
+
+          <div id="realtime" class="tab-content active">
+            <p id="previewNotice" role="status"></p>
+            <div id="previewBox" class="video-box" style="display: none;">
+              <img id="streamImg" alt="Live preview" style="max-width: 100%; height: auto;">
+            </div>
+
+            <div class="controls" style="display:none">
+              <div class="control-group">
+                <label>Confidence Threshold (置信度阈值)</label>
+                <div class="slider-container">
+                  <input type="range" id="confSlider" min="0.01" max="1.0" step="0.01" value="0.25">
+                  <span id="confValue" class="value-display">0.25</span>
+                </div>
+              </div>
+
+              <div class="control-group">
+                <label>IOU Threshold (NMS 阈值)</label>
+                <div class="slider-container">
+                  <input type="range" id="iouSlider" min="0.01" max="1.0" step="0.01" value="0.45">
+                  <span id="iouValue" class="value-display">0.45</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="analysis" class="tab-content">
+            <div class="video-analysis">
+              <h3>Analyze Local Video</h3>
+              <div class="control-group">
+                <label for="videoUpload">Upload New Video (.mp4, .avi, .mov, .mkv)</label>
+                <input type="file" id="videoUpload" accept=".mp4,.avi,.mov,.mkv">
+                <button class="btn" onclick="uploadVideo(event)">Upload</button>
+              </div>
+
+              <p id="uploadStatus" role="status"></p>
+              <p id="errorText" role="alert" style="color: #ff8080;"></p>
+              <div id="processingArea" style="display: none;">
+                <p id="statusText" role="status"></p>
+                <div class="progress-container">
+                  <div id="progressBar" class="progress-bar"></div>
+                  <div id="progressText" class="progress-text">0%</div>
+                </div>
+              </div>
+
+              <div class="control-group">
+                <label>File Management</label>
+                <button class="btn" onclick="refreshFileList()">Refresh List</button>
+                <table>
+                  <thead>
+                    <tr><th>File Name</th><th>Action</th></tr>
+                  </thead>
+                  <tbody id="fileTableBody">
+                    <!-- Files will be listed here -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <p style="color: #888; margin-top: 20px;">RKNN3 1.1.0 · MobileNetV2 · INT8 W8A8 · <a href="/docs" style="color:#00e676">API Docs</a></p>
+        </div>
+
+        <script>
+          const stream = document.getElementById('streamImg');
+          const errorText = document.getElementById('errorText');
+          const uploadStatus = document.getElementById('uploadStatus');
+          let previewEnabled = false;
+
+          async function requestJSON(url, options) {
+            const res = await fetch(url, options);
+            const data = await res.json().catch(() => null);
+            if (!res.ok || !data) {
+              const detail = data?.detail || data?.preview_error || data?.message;
+              const reason = Array.isArray(detail) ? detail.map(item => item.msg).join('; ') : detail;
+              throw new Error(reason || ('Unexpected response (HTTP ' + res.status + ')'));
+            }
+            return data;
+          }
+
+          function showTab(tabId) {
+            document.querySelectorAll('.tab-content, .tab').forEach(el => el.classList.remove('active'));
+            document.getElementById(tabId).classList.add('active');
+            document.getElementById(tabId + 'Tab').classList.add('active');
+            const showStream = tabId === 'realtime' && previewEnabled;
+            document.getElementById('previewBox').style.display = showStream ? 'inline-block' : 'none';
+            if (showStream) stream.src = '/api/video_feed';
+            else stream.removeAttribute('src');
+            if (tabId === 'analysis') refreshFileList();
+          }
+
+          function disablePreview(message) {
+            previewEnabled = false;
+            document.getElementById('previewNotice').textContent = message;
+            if (document.getElementById('realtime').classList.contains('active')) showTab('analysis');
+          }
+
+          stream.onerror = () => {
+            if (stream.hasAttribute('src')) disablePreview('Preview unavailable. Check the video source and reload.');
+          };
+          const variantStatus = document.getElementById('variantStatus');
+          requestJSON('/api/health').then(s => {
+            variantStatus.textContent = s.model + ' · ' + s.quantization + ' · ' + s.runtime;
+            previewEnabled = s.preview_enabled;
+            if (!previewEnabled) {
+              disablePreview('Preview is off. Start with --video, --rtsp or --camera_id 0 to enable it.');
+            } else if (document.getElementById('realtime').classList.contains('active')) {
+              showTab('realtime');
+            }
+          }).catch(e => {
+            variantStatus.textContent = 'Health check failed. ' + e.message;
+            disablePreview('Check the server and reload.');
+          });
+
+          const confSlider = document.getElementById('confSlider');
+          const iouSlider = document.getElementById('iouSlider');
+          const confValue = document.getElementById('confValue');
+          const iouValue = document.getElementById('iouValue');
+
+          function updateConfig() {
+            const obj_thresh = parseFloat(confSlider.value);
+            const nms_thresh = parseFloat(iouSlider.value);
+            confValue.innerText = obj_thresh.toFixed(2);
+            iouValue.innerText = nms_thresh.toFixed(2);
+
+            fetch('/api/config', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ obj_thresh, nms_thresh })
+            });
+          }
+
+          confSlider.oninput = updateConfig;
+          iouSlider.oninput = updateConfig;
+
+          // 初始化获取当前值
+          fetch('/api/config').then(res => res.json()).then(data => {
+            confSlider.value = data.obj_thresh;
+            iouSlider.value = data.nms_thresh;
+            confValue.innerText = data.obj_thresh.toFixed(2);
+            iouValue.innerText = data.nms_thresh.toFixed(2);
+          });
+
+          // 视频分析逻辑
+          async function uploadVideo(event) {
+            const fileInput = document.getElementById('videoUpload');
+            errorText.textContent = uploadStatus.textContent = '';
+            if (!fileInput.files[0]) {
+              errorText.textContent = 'Please select a video.';
+              return;
+            }
+
+            const formData = new FormData();
+            formData.append('file', fileInput.files[0]);
+
+            const btn = event.currentTarget;
+            btn.disabled = true;
+            btn.innerText = 'Uploading...';
+
+            try {
+                const data = await requestJSON('/api/video/upload', { method: 'POST', body: formData });
+                if (data.status !== 'uploaded') throw new Error(data.message || 'Upload was not confirmed.');
+                uploadStatus.textContent = 'Uploaded ' + data.filename + '. Select Analyze below.';
+                await refreshFileList();
+            } catch (e) {
+                errorText.textContent = 'Upload failed. ' + e.message;
+            } finally {
+                btn.disabled = false;
+                btn.innerText = 'Upload';
+            }
+          }
+
+          async function refreshFileList() {
+            let data;
+            try {
+              data = await requestJSON('/api/video/list');
+            } catch (e) {
+              errorText.textContent = 'Cannot refresh the file list. ' + e.message;
+              return;
+            }
+            const tbody = document.getElementById('fileTableBody');
+            tbody.innerHTML = '';
+
+            function addRow(filename, analyzed) {
+                const tr = document.createElement('tr');
+                const name = document.createElement('td');
+                name.textContent = filename + (analyzed ? ' (Analyzed)' : ' (Original)');
+                const action = document.createElement('td');
+                const btn = document.createElement('button');
+                btn.className = 'btn';
+                btn.textContent = analyzed ? 'Download' : 'Analyze';
+                btn.onclick = () => analyzed ? window.open('/api/video/download/' + encodeURIComponent(filename)) : analyzeVideo(filename);
+                action.appendChild(btn); tr.append(name, action); tbody.appendChild(tr);
+            }
+            data.uploads.forEach(f => addRow(f, false));
+            data.outputs.forEach(f => addRow(f, true));
+          }
+
+          async function analyzeVideo(filename) {
+            const formData = new FormData();
+            formData.append('filename', filename);
+            errorText.textContent = uploadStatus.textContent = '';
+            try {
+              const data = await requestJSON('/api/video/analyze', { method: 'POST', body: formData });
+              if (data.status !== 'started') throw new Error(data.message || 'Analysis was not confirmed.');
+              pollStatus();
+            } catch (e) {
+              errorText.textContent = 'Cannot start analysis. ' + e.message;
+            }
+          }
+
+          let statusTimer;
+          async function pollStatus(initial = false) {
+            clearTimeout(statusTimer);
+            try {
+              const data = await requestJSON('/api/video/status');
+              if (initial && !data.is_processing && !data.error) return;
+              document.getElementById('processingArea').style.display = 'block';
+              const label = data.is_processing ? 'Processing' : data.error ? 'Failed' : 'Completed';
+              document.getElementById('statusText').textContent = label + ' · ' + data.current_video;
+              document.getElementById('progressBar').style.width = data.progress + '%';
+              document.getElementById('progressText').textContent = data.progress + '%';
+              if (data.error) errorText.textContent = 'Analysis failed. ' + data.error;
+              else if (data.is_processing) statusTimer = setTimeout(pollStatus, 1000);
+              else if (data.progress === 100) await refreshFileList();
+            } catch (e) {
+              errorText.textContent = 'Cannot read analysis status. ' + e.message + ' Reload to retry.';
+            }
+          }
+
+          pollStatus(true);
+        </script>
+      </body>
+    </html>

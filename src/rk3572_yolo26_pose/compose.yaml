@@ -1,0 +1,10 @@
+services:
+  app:
+    image: rk3572-yolo26-pose:local
+    build:
+      context: .
+      dockerfile: ../../docker/rk3572/yolo26-pose.dockerfile
+    privileged: true
+    network_mode: host
+    environment:
+      MODEL_VARIANT: ${MODEL_VARIANT:-yolo26n-pose}

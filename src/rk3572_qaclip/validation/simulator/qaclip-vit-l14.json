@@ -1,0 +1,102 @@
+{
+  "variant": "qaclip-vit-l14",
+  "family": "qaclip",
+  "execution": "Darwin arm64 RKNN3 Toolkit 1.1.0 simulator",
+  "hardware_inference": false,
+  "quantization": "w8a8",
+  "target": "rk3572",
+  "source": [
+    "video/test.mp4 frame 0"
+  ],
+  "artifacts": {
+    "qaclip-text": {
+      "onnx_sha256": "13c75fe0f32cbf8af3580048ed29cdd74fb1224c878ed1fcc33a853b7fc94cd4",
+      "packaged_sha256": [
+        "c6d0dd4fb08583e6a5d9d4351a3b3d02ab0bde55aa56d79e9447d8110ba49922",
+        "fd52195e0edb2ed06a161601d1bd25165b94639cb292ec8a1efab5d02cd724ec"
+      ],
+      "load_rknn_ok": true,
+      "rebuild_sha256": [
+        "c6d0dd4fb08583e6a5d9d4351a3b3d02ab0bde55aa56d79e9447d8110ba49922",
+        "fd52195e0edb2ed06a161601d1bd25165b94639cb292ec8a1efab5d02cd724ec"
+      ],
+      "weight_identical": true,
+      "rknn_identical": true
+    },
+    "qaclip-vision": {
+      "onnx_sha256": "a93fe02b4edea824a06c92d12a83b07d14ec4dc2d31b949c07e779a99ed61ea0",
+      "packaged_sha256": [
+        "161ad1bcec29a91388db8e5c78c171829fa36753368aee710583c2c621f5e4db",
+        "6c5874032a79243e6b3c16d892ced33123865a6ca268c9fce2b0bc13fd5a0d14"
+      ],
+      "load_rknn_ok": true,
+      "rebuild_sha256": [
+        "161ad1bcec29a91388db8e5c78c171829fa36753368aee710583c2c621f5e4db",
+        "6c5874032a79243e6b3c16d892ced33123865a6ca268c9fce2b0bc13fd5a0d14"
+      ],
+      "weight_identical": true,
+      "rknn_identical": true
+    }
+  },
+  "classes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "predictions": [
+    {
+      "class": "一条公路",
+      "class_id": 6,
+      "confidence": 0.34522414207458496,
+      "cosine_similarity": 0.23843491077423096
+    },
+    {
+      "class": "一栋房子",
+      "class_id": 7,
+      "confidence": 0.2232930213212967,
+      "cosine_similarity": 0.2340775728225708
+    },
+    {
+      "class": "一辆卡车",
+      "class_id": 1,
+      "confidence": 0.21900002658367157,
+      "cosine_similarity": 0.23388344049453735
+    },
+    {
+      "class": "一辆自行车",
+      "class_id": 4,
+      "confidence": 0.14798399806022644,
+      "cosine_similarity": 0.2299635410308838
+    },
+    {
+      "class": "一辆汽车",
+      "class_id": 0,
+      "confidence": 0.03152846917510033,
+      "cosine_similarity": 0.2145005762577057
+    },
+    {
+      "class": "一个行人",
+      "class_id": 5,
+      "confidence": 0.027048606425523758,
+      "cosine_similarity": 0.21296793222427368
+    },
+    {
+      "class": "一辆摩托车",
+      "class_id": 3,
+      "confidence": 0.005374947562813759,
+      "cosine_similarity": 0.19680820405483246
+    },
+    {
+      "class": "一辆公交车",
+      "class_id": 2,
+      "confidence": 0.0005467684823088348,
+      "cosine_similarity": 0.1739521622657776
+    }
+  ],
+  "status": "passed"
+}

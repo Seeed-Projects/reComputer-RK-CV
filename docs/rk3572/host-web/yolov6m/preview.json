@@ -1,0 +1,50 @@
+{
+  "execution": "macOS ONNX Runtime CPU HTTP regression",
+  "hardware_inference": false,
+  "rknn_inference": false,
+  "browser_automation": false,
+  "family": "yolov6",
+  "variant": "yolov6m",
+  "mode": "preview",
+  "status": "passed",
+  "arguments": [
+    "--variant",
+    "yolov6m",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "0",
+    "--video",
+    "video/test.mp4"
+  ],
+  "inputs": {
+    "yolov6m": {
+      "onnx_sha256": "e0fa7e3f0508802a110f14f477ca23666df4ed3182bc63ef1abab8271f635408",
+      "outputs": [
+        "outputs",
+        "502",
+        "508",
+        "515",
+        "520",
+        "526",
+        "533",
+        "538",
+        "544"
+      ],
+      "ort": "1.22.1"
+    }
+  },
+  "service_sha256": "890975ddd670bb9c8d1049b243dba3dac6c2dfb8c5ab98fc513dabb79e6ff232",
+  "engine_sha256": "0fe7bdec3ac38eb3598ba8f67fa99e5fcf912d827004e98194772a38a6862971",
+  "ui_sha256": "17bad8cf7bedbf313b617b26005a519fae718b3d87f6608faf89b0f89c529eb5",
+  "index_html": true,
+  "health_ok": true,
+  "snapshot_hw": [
+    720,
+    1280
+  ],
+  "mjpeg": true,
+  "concurrent_identical_predictions": 8,
+  "current_frame_prediction": true,
+  "current_frame_predictions": 36
+}
