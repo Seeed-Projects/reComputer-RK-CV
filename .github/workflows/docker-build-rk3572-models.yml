@@ -1,0 +1,68 @@
+name: Build RK3572 CV model images
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        type: choice
+        description: RK3572 demo
+        options: [all, yunet, mobilenetv3, lraspp, midas, mediapipe_pose, ppocrv4]
+        default: all
+  push:
+    branches: [main]
+    paths:
+      - 'src/rk3572_yunet/**'
+      - 'docker/rk3572/yunet.dockerfile'
+      - 'src/rk3572_mobilenetv3/**'
+      - 'docker/rk3572/mobilenetv3.dockerfile'
+      - 'src/rk3572_lraspp/**'
+      - 'docker/rk3572/lraspp.dockerfile'
+      - 'src/rk3572_midas/**'
+      - 'docker/rk3572/midas.dockerfile'
+      - 'src/rk3572_mediapipe_pose/**'
+      - 'docker/rk3572/mediapipe-pose.dockerfile'
+      - 'src/rk3572_ppocrv4/**'
+      - 'docker/rk3572/ppocrv4.dockerfile'
+permissions:
+  contents: read
+  packages: write
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        model: [yunet, mobilenetv3, lraspp, midas, mediapipe_pose, ppocrv4]
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        if: github.event_name == 'push' || inputs.model == 'all' || inputs.model == matrix.model
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            docker/rk3572/
+            src/rk3572_${{ matrix.model }}/
+          sparse-checkout-cone-mode: false
+      - name: Build and check ARM64 service
+        if: github.event_name == 'push' || inputs.model == 'all' || inputs.model == matrix.model
+        env:
+          MODEL: ${{ matrix.model }}
+        run: |
+          slug="${MODEL//_/-}"
+          image="ghcr.io/seeed-projects/recomputer-rk-cv/rk3572-$slug"
+          echo "IMAGE=$image" >> "$GITHUB_ENV"
+          docker build --label "org.opencontainers.image.source=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" \
+            --label "org.opencontainers.image.revision=$GITHUB_SHA" \
+            -t "$image:$GITHUB_SHA" -f "docker/rk3572/$slug.dockerfile" "src/rk3572_$MODEL"
+          docker run --rm --entrypoint python3 "$image:$GITHUB_SHA" -c 'import web_detection as service; assert "/api/predict" in service.app.openapi()["paths"]'
+      - uses: docker/login-action@v4
+        if: env.IMAGE && github.ref == 'refs/heads/main'
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Publish model image
+        if: env.IMAGE && github.ref == 'refs/heads/main'
+        run: |
+          docker push "$IMAGE:$GITHUB_SHA"
+          docker tag "$IMAGE:$GITHUB_SHA" "$IMAGE:latest"
+          docker push "$IMAGE:latest"

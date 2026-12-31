@@ -1,0 +1,26 @@
+{
+  "title": "YuNet",
+  "family": "yunet",
+  "variants": [
+    "yunet"
+  ],
+  "default_variant": "yunet",
+  "model_files": [
+    "yunet"
+  ],
+  "quantization": "fp16",
+  "runtime_version": "1.1.0",
+  "runtime_base": "rk3572-runtime:1.1.0",
+  "target_platform": "rk3572",
+  "core_mask": 1,
+  "image": "rk3572-yunet",
+  "assets": {
+    "variant": "fp16",
+    "files": {
+      "yunet.rknn": "ac967cf9d3108d38673204227145784143f20777ce508ff116160a5132382c46",
+      "yunet.weight": "678a6b2d6dbf42a2a8149cbc1d552b48e9dd8b6fd924e9fe59545e0a958e64f2"
+    },
+    "repo": "HanzoHuang/YuNet-2023mar-RKNN3",
+    "revision": "56140b3a265797f84b2dc3e0f954de752bb61f48"
+  }
+}

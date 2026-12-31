@@ -1,0 +1,15 @@
+services:
+  app:
+    image: ghcr.io/seeed-projects/recomputer-rk-cv/rk3572-mediapipe-pose:latest
+    build:
+      context: .
+      dockerfile: ../../docker/rk3572/mediapipe-pose.dockerfile
+    devices:
+      - /dev/rknpu3:/dev/rknpu3
+      - /dev/dma_heap/system:/dev/dma_heap/system
+    ports:
+      - "8000:8000"
+    volumes:
+      - mediapipe-pose-models:/app/model
+volumes:
+  mediapipe-pose-models:

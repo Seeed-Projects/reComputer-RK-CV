@@ -327,3 +327,14 @@ Integrated NPU · INT8 W8A8 · RKNN3 Lite 1.1.0. Set up the [native runtime](run
 
 [Board validation and retest instructions (Chinese)](docs/rk3572/ACCEPTANCE_zh.md)
 <!-- rk3572-cv:end -->
+
+### RK3572 · FP16 / Non-quantized
+
+| Project | Model source |
+|---|---|
+| [YuNet](src/rk3572_yunet/README.md) | Hugging Face |
+| [MobileNetV3 Small](src/rk3572_mobilenetv3/README.md) | Local mount |
+| [LR-ASPP](src/rk3572_lraspp/README.md) | Local mount |
+| [MiDaS Small](src/rk3572_midas/README.md) | Local mount |
+| [MediaPipe Pose](src/rk3572_mediapipe_pose/README.md) | Hugging Face |
+| [PP-OCRv4](src/rk3572_ppocrv4/README.md) | Hugging Face |

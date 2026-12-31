@@ -1,0 +1,26 @@
+{
+  "title": "MediaPipe Pose",
+  "family": "mediapipe-pose",
+  "variants": [
+    "pose"
+  ],
+  "default_variant": "pose",
+  "model_files": [
+    "pose"
+  ],
+  "quantization": "nonquantized",
+  "runtime_version": "1.1.0",
+  "runtime_base": "rk3572-runtime:1.1.0",
+  "target_platform": "rk3572",
+  "core_mask": 1,
+  "image": "rk3572-mediapipe-pose",
+  "assets": {
+    "variant": "nonquantized",
+    "files": {
+      "pose.rknn": "ac8e0682fd8af3ffbcd54cb170f0ebc350b72418a90bc482b41e748ae9385afd",
+      "pose.weight": "d77c57d06ba731975d6e16313cb541453b7860930097e0cc28dc9c198f12279b"
+    },
+    "repo": "HanzoHuang/MediaPipe-Pose-2023mar-RKNN3",
+    "revision": "c6915e44b477012d637d91ebd3992381ad2fcc86"
+  }
+}

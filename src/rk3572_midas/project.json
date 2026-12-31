@@ -1,0 +1,24 @@
+{
+  "title": "MiDaS Small",
+  "family": "midas",
+  "variants": [
+    "depth"
+  ],
+  "default_variant": "depth",
+  "model_files": [
+    "depth"
+  ],
+  "quantization": "nonquantized",
+  "runtime_version": "1.1.0",
+  "runtime_base": "rk3572-runtime:1.1.0",
+  "target_platform": "rk3572",
+  "core_mask": 1,
+  "image": "rk3572-midas",
+  "assets": {
+    "variant": "nonquantized",
+    "files": {
+      "depth.rknn": "6daa630aae959b1e255eb5b2c5733d39441479bd708e62078f9d5e58725686ca",
+      "depth.weight": "84e6e652ed836db6cb501dd37f5046a3c2b321cebcb000414ffff3b1ab282c47"
+    }
+  }
+}

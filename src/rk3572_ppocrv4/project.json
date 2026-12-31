@@ -1,0 +1,29 @@
+{
+  "title": "PP-OCRv4",
+  "family": "ppocrv4",
+  "variants": [
+    "det"
+  ],
+  "default_variant": "det",
+  "model_files": [
+    "det",
+    "rec"
+  ],
+  "quantization": "nonquantized",
+  "runtime_version": "1.1.0",
+  "runtime_base": "rk3572-runtime:1.1.0",
+  "target_platform": "rk3572",
+  "core_mask": 1,
+  "image": "rk3572-ppocrv4",
+  "assets": {
+    "variant": "nonquantized",
+    "files": {
+      "det.rknn": "9bf9494ba46582852ccb9818818efecdf6aa4a26e14fc717beec23f3680e4e0c",
+      "det.weight": "4e16a65e3c335bc037742e1ecf5badce665d43d8b884ddc6417015aeb8ab2d60",
+      "rec.rknn": "064aed810a9e3ff40c8c343b644e4af0f38580af029fc0677e051987f11ae332",
+      "rec.weight": "62fd8936ad0f61a3334da26d537f0d96a7d6f01942b6ffaccb7d6501e0592e74"
+    },
+    "repo": "HanzoHuang/PP-OCRv4-zh-en-RKNN3",
+    "revision": "c528bf1422cb9d934574d701aa5803a55f8d1006"
+  }
+}

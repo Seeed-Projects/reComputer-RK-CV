@@ -1,0 +1,24 @@
+{
+  "title": "MobileNetV3 Small",
+  "family": "mobilenetv3",
+  "variants": [
+    "mobile"
+  ],
+  "default_variant": "mobile",
+  "model_files": [
+    "mobile"
+  ],
+  "quantization": "fp16",
+  "runtime_version": "1.1.0",
+  "runtime_base": "rk3572-runtime:1.1.0",
+  "target_platform": "rk3572",
+  "core_mask": 1,
+  "image": "rk3572-mobilenetv3",
+  "assets": {
+    "variant": "fp16",
+    "files": {
+      "mobile.rknn": "9c081ba5eebe935fd5850dcaa76c5e4ce8eb2902bfaa74bfe5f8abb5a6de7354",
+      "mobile.weight": "58b463e614c1a4479c1e266c81a10e3a917ee8019259c287eb8a62be85516b21"
+    }
+  }
+}

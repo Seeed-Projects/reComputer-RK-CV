@@ -327,3 +327,14 @@ RK182x 模型现在共享含固件、驱动和 proxy 初始化的基础镜像，
 
 [板端验收与复测](docs/rk3572/ACCEPTANCE_zh.md)
 <!-- rk3572-cv:end -->
+
+### RK3572 · FP16 / 非量化
+
+| 项目 | 模型来源 |
+|---|---|
+| [YuNet](src/rk3572_yunet/README_zh.md) | Hugging Face |
+| [MobileNetV3 Small](src/rk3572_mobilenetv3/README_zh.md) | 本地挂载 |
+| [LR-ASPP](src/rk3572_lraspp/README_zh.md) | 本地挂载 |
+| [MiDaS Small](src/rk3572_midas/README_zh.md) | 本地挂载 |
+| [MediaPipe Pose](src/rk3572_mediapipe_pose/README_zh.md) | Hugging Face |
+| [PP-OCRv4](src/rk3572_ppocrv4/README_zh.md) | Hugging Face |

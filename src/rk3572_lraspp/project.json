@@ -1,0 +1,24 @@
+{
+  "title": "LR-ASPP",
+  "family": "lraspp",
+  "variants": [
+    "segment"
+  ],
+  "default_variant": "segment",
+  "model_files": [
+    "segment"
+  ],
+  "quantization": "fp16",
+  "runtime_version": "1.1.0",
+  "runtime_base": "rk3572-runtime:1.1.0",
+  "target_platform": "rk3572",
+  "core_mask": 1,
+  "image": "rk3572-lraspp",
+  "assets": {
+    "variant": "fp16",
+    "files": {
+      "segment.rknn": "1a6bc0509dbeecaa2d7f786c003c36c78ea7bfa402903bf7f3caaad4d2b3c0f3",
+      "segment.weight": "6d31c2bf037ab0c9c7ee4ab1e79c540e4e1a27b5ae2b822dd8c05792e4af3333"
+    }
+  }
+}
